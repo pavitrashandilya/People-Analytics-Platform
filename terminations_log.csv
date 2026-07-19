@@ -1,0 +1,114 @@
+Employee_ID,Termination_Date,Termination_Type,Reason,Regrettable,Last_Working_Day,Notice_Period_Days,Rehire_Eligible,Exit_Interview_Done
+EMP1572,03/10/2025,Voluntary,Personal reasons,No,"Oct 03, 2025",30,Yes,Yes
+EMP1123,12/04/2024,voluntary,Lack of growth,FALSE,04/12/2024,60,No,Yes
+EMP1085,14/01/2026,VOL,Lack of growth,N,14-01-2026,0,No,Pending
+EMP1471,19 Jun 2022,Resignation,Personal reasons,N,"Jun 19, 2022",Two months,yes,
+EMP1283,13 May 2023,Voluntary,Personal reasons,FALSE,2023-05-13,,yes,Pending
+EMP1232,"Sep 10, 2022",Resignation,-,yes,10-Sep-22,,No,
+EMP1197,26-Nov-25,involuntary,Performance,N,26-11-2025,30,No,Yes
+EMP1294,27 Dec 2024,voluntary,Personal reasons,TRUE,27/12/2024,,Yes,No
+EMP1476,24/01/2022,VOL,Relocation,no,24-Jan-22,60,yes,Pending
+EMP1118,30 Jul 2024,Voluntary,Work-life balance,yes,"Jul 30, 2024",90,No,Pending
+EMP1021,01/25/2026,Voluntary,Higher pay,N,25 Jan 2026,60,no,
+EMP1479,19 May 2026,voluntary,Better opportunity,no,19-05-2026,,Yes,No
+EMP1400,16 Mar 2026,Resignation,Lack of growth,FALSE,03/16/2026,30,no,Pending
+EMP1341,09/13/2022,Resignation,Relocation,Yes,13/09/2022,,yes,No
+EMP1176,10-Jul-25,Resignation,Better opportunity,Y,10-07-2025,,No,
+EMP1038,01/10/2022,Voluntary,Better opportunity,yes,10-Jan-22,45,Yes,No
+EMP1127,07/13/2025,INVOL,Contract ended,no,"Jul 13, 2025",45,no,
+EMP1305,07 Jun 2025,voluntary,Higher studies,N,07/06/2025,0,No,
+EMP1411,"Dec 23, 2024",INVOL,Redundancy,N,23-12-2024,0,Yes,Yes
+EMP1246,29/07/2022,Voluntary,Career change,Yes,29 Jul 2022,Two months,No,Yes
+EMP1069,24-12-2022,voluntary,Career change,FALSE,"Dec 24, 2022",60,Yes,No
+EMP1246,29/07/2022,Voluntary,Career change,Yes,29 Jul 2022,Two months,No,Yes
+EMP1408,06-01-2023,Termination,Redundancy,No,"Jan 06, 2023",Two months,no,
+EMP1253,15/12/2025,voluntary,Personal reasons,Yes,15-Dec-25,90,No,
+EMP1331,02/13/2022,voluntary,Better opportunity,No,13/02/2022,,yes,Yes
+EMP1011,05/05/2025,VOL,Better opportunity,TRUE,05 May 2025,90,No,Pending
+EMP1467,2022-08-12,VOL,Personal reasons,No,12 Aug 2022,Two months,No,Pending
+EMP1462,2022-11-21,VOL,Higher pay,no,21-Nov-22,,no,Pending
+EMP1573,03/05/2023,voluntary,Manager conflict,Yes,"May 03, 2023",Two months,No,Pending
+EMP1537,13-06-2022,Resignation,Higher studies,Yes,13 Jun 2022,60,no,Pending
+EMP1166,18-02-2023,voluntary,Higher studies,Yes,18 Feb 2023,Two months,No,
+EMP1377,08/06/2025,VOL,Lack of growth,no,06/08/2025,0,no,Pending
+EMP1257,14/02/2026,voluntary,Higher studies,Yes,02/14/2026,45,No,No
+EMP1004,2026-01-22,Voluntary,Manager conflict,No,"Jan 22, 2026",45,yes,Yes
+EMP1434,"Mar 09, 2026",VOL,null,Yes,2026-03-09,Two months,yes,Yes
+EMP1121,2025-12-03,VOL,Career change,Y,03/12/2025,,No,No
+EMP1567,23/10/2023,Resignation,Personal reasons,TRUE,23 Oct 2023,0,yes,Pending
+EMP1436,06-01-2024,Resignation,Relocation,yes,06/01/2024,90,no,Yes
+EMP1594,25/10/2023,VOL,Career change,TRUE,"Oct 25, 2023",30,yes,Pending
+EMP1531,08/20/2023,voluntary,Work-life balance,no,20-Aug-23,30,yes,Yes
+EMP1454,"Feb 19, 2023",INVOL,Restructuring,N,2023-02-19,60,Yes,Yes
+EMP1103,2022-04-14,Voluntary,Work-life balance,Yes,14/04/2022,45,no,No
+EMP1151,08-03-2022,Resignation,Better opportunity,Y,08-Mar-22,30,no,Yes
+EMP1401,01/13/2023,Termination,Redundancy,No,13/01/2023,90,no,Yes
+EMP1499,07/01/2024,involuntary,Restructuring,No,01-Jul-24,0,yes,Yes
+EMP1407,"Jan 20, 2024",voluntary,Better opportunity,no,2024-01-20,0,Yes,
+EMP1134,14-Apr-25,voluntary,Higher pay,N,14/04/2025,45,Yes,Yes
+EMP1523,16-Feb-26,INVOL,Restructuring,N,2026-02-16,60,Yes,Yes
+EMP1186,13/12/2025,Voluntary,Relocation,N,2025-12-13,Two months,Yes,
+EMP1405,2025-12-06,Termination,Restructuring,No,12/06/2025,45,Yes,
+EMP1567,23/10/2023,Resignation,Personal reasons,TRUE,23 Oct 2023,0,yes,Pending
+EMP1350,2022-05-29,voluntary,Higher studies,yes,05/29/2022,90,Yes,
+EMP1577,08-09-2023,Voluntary,Higher studies,no,08 Sep 2023,Two months,Yes,Pending
+EMP1230,23 Nov 2025,Voluntary,Lack of growth,Yes,23 Nov 2025,,No,Pending
+EMP1046,"Apr 27, 2025",voluntary,Manager conflict,No,04/27/2025,,No,
+EMP1263,31/03/2025,Voluntary,Work-life balance,yes,31-03-2025,90,Yes,
+EMP1071,"Oct 16, 2025",Resignation,Work-life balance,no,2025-10-16,45,No,Yes
+EMP1337,"Feb 07, 2024",VOL,null,FALSE,"Feb 07, 2024",,yes,
+EMP1180,"Aug 26, 2024",Resignation,Personal reasons,No,26/08/2024,Two months,No,Pending
+EMP1193,01-Mar-26,VOL,Relocation,TRUE,01-Mar-26,0,No,No
+EMP1228,18 Jun 2024,Resignation,Better opportunity,no,06/18/2024,45,No,Pending
+EMP1179,11/14/2023,VOL,Career change,FALSE,14-11-2023,30,No,No
+EMP1412,"Nov 30, 2023",Voluntary,Higher pay,yes,2023-11-30,90,No,
+EMP1511,2023-03-28,Resignation,Higher pay,FALSE,28-Mar-23,0,Yes,No
+EMP1130,13 Sep 2023,voluntary,Relocation,Y,13 Sep 2023,,no,No
+EMP1306,03/06/2022,Involuntary,Performance,N,06/03/2022,,No,No
+EMP1004,2026-01-22,Voluntary,Manager conflict,No,"Jan 22, 2026",45,yes,Yes
+EMP1376,17/11/2024,Voluntary,Lack of growth,no,11/17/2024,30,Yes,Pending
+EMP1034,2025-11-11,Resignation,Lack of growth,Yes,"Nov 11, 2025",0,yes,
+EMP1307,06-05-2024,voluntary,Lack of growth,FALSE,06 May 2024,60,No,
+EMP1284,19 Apr 2026,Voluntary,Better opportunity,no,19 Apr 2026,60,Yes,Yes
+EMP1383,12-Apr-26,INVOL,Contract ended,N,12/04/2026,30,no,Pending
+EMP1559,"Jan 20, 2022",voluntary,Work-life balance,N,20 Jan 2022,,no,No
+EMP1396,28-Jul-22,involuntary,Redundancy,no,28/07/2022,,no,Pending
+EMP1116,07/23/2023,Voluntary,Personal reasons,No,"Jul 23, 2023",,Yes,
+EMP1204,"Feb 06, 2022",voluntary,Better opportunity,no,02/06/2022,30,yes,Yes
+EMP1146,13-07-2025,Involuntary,Redundancy,No,13-Jul-25,0,Yes,Pending
+EMP1055,"Apr 28, 2023",Termination,Misconduct,no,28-04-2023,60,yes,No
+EMP1255,24-06-2025,Resignation,Higher studies,Y,"Jun 24, 2025",90,No,Yes
+EMP1043,07-Nov-23,Resignation,Work-life balance,no,07 Nov 2023,Two months,yes,No
+EMP1474,"Dec 24, 2023",Voluntary,Relocation,yes,24-Dec-23,0,yes,Pending
+EMP1238,10-10-2025,VOL,Manager conflict,yes,10/10/2025,,no,
+EMP1194,03/10/2025,Resignation,Higher studies,FALSE,03-10-2025,30,Yes,Yes
+EMP1190,2026-04-17,Voluntary,Better opportunity,yes,"Apr 17, 2026",,Yes,No
+EMP1026,"Aug 16, 2023",VOL,Lack of growth,TRUE,16-Aug-23,45,no,Pending
+EMP1012,02/03/2025,voluntary,Career change,TRUE,02/03/2025,,no,Yes
+EMP1160,29 Dec 2024,Resignation,Personal reasons,Yes,"Dec 29, 2024",,No,No
+EMP1044,09/01/2022,voluntary,null,yes,09-Jan-22,60,no,Pending
+EMP1235,13-12-2025,voluntary,-,No,13-12-2025,45,yes,No
+EMP1397,30/08/2025,Resignation,Better opportunity,TRUE,30-Aug-25,45,Yes,Pending
+EMP1086,30 Jun 2026,VOL,Career change,TRUE,06/30/2026,60,no,
+EMP1210,27 Apr 2025,Termination,Performance,no,27-04-2025,90,Yes,Yes
+EMP1003,01/18/2026,voluntary,Better opportunity,no,18 Jan 2026,30,no,Yes
+EMP1144,2023-12-17,voluntary,Work-life balance,Y,"Dec 17, 2023",Two months,no,Yes
+EMP1345,29-05-2024,Termination,Performance,no,"May 29, 2024",45,no,
+EMP1097,02 Apr 2026,voluntary,Higher pay,N,02 Apr 2026,90,no,Yes
+EMP1016,25-Jun-25,Voluntary,Higher pay,N,06/25/2025,30,no,Pending
+EMP1174,01 Apr 2025,VOL,-,FALSE,04/01/2025,,No,Pending
+EMP1145,07-Sep-24,Voluntary,Better opportunity,FALSE,"Sep 07, 2024",60,Yes,Yes
+EMP1144,2023-12-17,voluntary,Work-life balance,Y,"Dec 17, 2023",Two months,no,Yes
+EMP1514,27-Feb-26,Resignation,Personal reasons,yes,02/27/2026,Two months,Yes,No
+EMP1106,04 Nov 2024,Voluntary,Higher studies,Yes,04-Nov-24,45,no,
+EMP1142,2024-12-27,VOL,Higher studies,FALSE,27/12/2024,60,Yes,
+EMP9999,15-03-2025,Voluntary,Better opportunity,Yes,15/03/2025,30,Yes,Yes
+EMP1168,"Mar 20, 2026",Termination,Redundancy,no,20 Mar 2026,0,no,No
+EMP1440,23/05/2023,Termination,Redundancy,No,05/23/2023,90,no,Pending
+EMP1051,29/08/2022,Voluntary,Manager conflict,FALSE,29/08/2022,0,yes,
+EMP1580,10/05/2025,Voluntary,Higher studies,TRUE,"Oct 05, 2025",30,yes,
+EMP1575,16 Aug 2023,Voluntary,Manager conflict,N,16/08/2023,Two months,no,Pending
+EMP1237,"Oct 10, 2025",Resignation,Relocation,No,10/10/2025,30,no,No
+EMP1112,10-01-2025,Termination,Restructuring,N,10-Jan-25,0,Yes,
+EMP1289,"May 05, 2023",VOL,Higher pay,FALSE,05/05/2023,Two months,no,Yes
+EMP1529,"Oct 31, 2024",Termination,-,no,31/10/2024,30,Yes,

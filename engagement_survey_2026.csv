@@ -1,0 +1,430 @@
+Response_ID,Employee_ID,Survey_Date,Department_SelfReported,Engagement_Score,eNPS,Manager_Effectiveness,WorkLife_Balance,Career_Growth,Recommend_Company,Comments
+R5214,,10-05-2026,sales,3,5,2,5,1,no,Love the flexibility
+R5195,EMP1287,2026/05/12,I.T.,3,7,3,5,2,Y,Too many meetings
+R5071,EMP1104,2026/05/12,cust support,2,3,2,3,4,Y,Great team culture
+R5038,EMP1054,2026-05-10,operations,2,4,2,1,4,N,Happy overall
+R5093,EMP1135,2026-05-10,engineering,2,2,4,1,3,Maybe,Workload is high
+R5316,,10-05-2026,ENGINEERING,5,8,5,4,1,Y,Too many meetings
+R5219,EMP1327,May 2026,finance,4,9,2,5,5,no,Compensation could improve
+R5252,EMP1373,2026/05/12,Fin,2,3,-,2,5,no,Happy overall
+R5085,EMP1121,2026-05-10,it,4,8,3,1,3,Yes,
+R5323,EMP1473,10-05-2026,legal,4,6,5,1,5,Maybe,Too many meetings
+R5031,,May 2026,Finance,4,8,3,2,1,Y,Need clearer goals
+R5065,EMP1095,May 2026,IT,4,6,4,1,5,no,
+R5164,EMP1233,May 2026,LEGAL,5,9,4,4,1,Y,Recognition is lacking
+R5264,,2026-05-10,H.R.,4,7,4,1,2,Y,Need clearer goals
+R5296,EMP1437,May 2026, Marketing,3,7,  ,4,5,Maybe,Leadership is approachable
+R5213,,2026/05/12,Product Mgmt,4,9,3,1,5,no,Career growth unclear
+R5396,EMP1568,10-05-2026,LEGAL,1,1,2,4,2,Yes,Great team culture
+R5336,EMP1486,2026/05/12,engineering,3,6,4,5,4,Maybe,Workload is high
+R5147,EMP1211,2026/05/12, Finance ,4,8,1,2,4,No,
+R5030,EMP1040,2026-05-10,Engineering,4,7,2,5,3,yes,Great team culture
+R5180,EMP1258,10-05-2026,product,1,3,1,3,,Yes,Manager is supportive
+R5168,EMP1239,2026/05/12,HR,5,8,2,4,5,no,Career growth unclear
+R5295,EMP1435,May 2026,Operation,5,9,3,2,3,no,
+R5305,EMP1450,May 2026,Legal & Compliance,2,5,2,3,3,Y,Happy overall
+R5087,EMP1124,10-05-2026,Mktg,2,2,5,1,5,No,Good learning opportunities
+R5401,EMP1575,2026-05-10,marketing,4,7,1,2,2,Yes,Leadership is approachable
+R5133,EMP1191,May 2026,LEGAL,4,9,5,3,3,yes,Need better work-life balance
+R5074,EMP1108,2026/05/12,MARKETING,3,6,2,2,4,no,Recognition is lacking
+R5079,EMP1114,10-05-2026,marketing,4,6,,3,4,No,Need clearer goals
+R5145,EMP1209,2026/05/12,Information Technology,4,7,3,2,4,Yes,Career growth unclear
+R5339,EMP1490,May 2026, Finance ,1,0,2,2,3,N,Love the flexibility
+R5300,,2026-05-10,cust support,2,NA,1,NA,5,No,Love the flexibility
+R5076,EMP1110,2026-05-10,PRODUCT,5,9,1,5,2,yes,Career growth unclear
+R5182,EMP1264,2026/05/12,MARKETING,2,2,2,5,2,yes,Great team culture
+R5371,EMP1530,2026/05/12,Information Technology,3,4,4,3,3,yes,Need clearer goals
+R5268,EMP1395,10-05-2026,legal,1,3,-,3,3,Y,Career growth unclear
+R5310,EMP1456,2026-05-10,Support,4,7,4,3,4,Maybe,Need better work-life balance
+R5235,EMP1350,2026/05/12,Finance,3,5,1,3,5,Yes,Leadership is approachable
+R5072,EMP1106,10-05-2026,Fin,1,2,3,3,4,N,Need better work-life balance
+R5151,EMP1216,10-05-2026,OPS,4,9,2,5,4,Yes,Need clearer goals
+R5004,EMP1006,2026/05/12,MARKETING,3,6,1,4,4,N,Workload is high
+R5193,EMP1281,2026/05/12,Sale,3,4,4,NA,4,Yes,Good learning opportunities
+R5215,EMP1322,2026-05-10,Engineering,3,6,1,5,5,No,Love the flexibility
+R5360,EMP1515,2026-05-10,Legal,1,3,5,1,2,yes,WFH policy is great
+R5220,EMP1328,10-05-2026,ENGINEERING,5,8,1,1,5,Y,Good learning opportunities
+R5263,EMP1388,May 2026,Engineering,4,8,1,2,3,no,Need better work-life balance
+R5101,EMP1144,2026/05/12,Human Resources,5,9,N/A,4,null,Maybe,Career growth unclear
+R5261,EMP1386,May 2026,Support,4,7,2,4,1,yes,Workload is high
+R5348,EMP1500,10-05-2026,hr,3,6,5,3,1,yes,Compensation could improve
+R5005,EMP1007,10-05-2026,MARKETING,4,9,1,4,2,N,Manager is supportive
+R5328,,2026-05-10,operations,4,9,1,3,1,Maybe,Happy overall
+R5099,EMP1142,2026/05/12,Product,4,8,2,2,1,Y,Need better work-life balance
+R5254,EMP1375,10-05-2026,LEGAL,2,3,1,2,1,yes,Too many meetings
+R5269,EMP1396,10-05-2026,sales,4,7,5,3,5,no,Great team culture
+R5077,EMP1111,10-05-2026,legal,5,9,5,4,4,no,Recognition is lacking
+R5166,,May 2026,Sales,4,6,3,4,1,yes,Need clearer goals
+R5388,EMP1555,2026-05-10,engineering,2,2,1,4,2,N,Manager is supportive
+R5032,EMP1044,May 2026,OPS,4,7,2,3,2,Maybe,Workload is high
+R5056,EMP1081,May 2026,Support,4,9,3,1,2,No,Too many meetings
+R5142,EMP1205,2026/05/12,product,4,6,2,1,4,no,Too many meetings
+R5346,,2026/05/12,marketing,4,6,1,2,2,Y,Need clearer goals
+R5190,EMP1277,10-05-2026,product,2,4,4,5,1,Yes,Manager is supportive
+R5224,,May 2026, Finance ,2,2,1,2,5,no,Happy overall
+R5116,EMP1165,2026/05/12,Sale,5,10,2,4,2,Y,Manager is supportive
+R5039,EMP1055,May 2026,Customer Support,3,6,3,2,3,Yes,Happy overall
+R5194,EMP1282,May 2026,Sale,4,6,4,1,2,yes,Recognition is lacking
+R5378,EMP1541,May 2026,OPS,4,9,3,4,1,N,
+R5306,EMP1451,2026-05-10,I.T.,4,8,1,5,4,Yes,Recognition is lacking
+R5084,EMP1119,May 2026,legal,1,3,1,4,5,yes,Good learning opportunities
+R5349,EMP1501,2026/05/12,MARKETING,1,2,1,5,1,no,Too many meetings
+R5246,EMP1367,2026/05/12,marketing,3,7,2,1,5,yes,
+R5008,EMP1010,10-05-2026,Product Mgmt,4,8,4,2,2,Maybe,Career growth unclear
+R5223,EMP1332,May 2026,ENGINEERING,4,9,2,3,1,yes,Manager is supportive
+R5082,EMP1117,May 2026,Sale,3,4,2,2,null,no,Career growth unclear
+R5364,EMP1520,2026-05-10,Fin,5,10,5,3,1,Yes,Need clearer goals
+R5066,,2026-05-10,Human Resource,1,0,2,5,5,N,WFH policy is great
+R5379,EMP1542,2026/05/12,PRODUCT,1,3,4,2,1,Y,Manager is supportive
+R5343,EMP1494,10-05-2026,Product,4,8,2,5,4,Maybe,
+R5097,EMP1139,10-05-2026,Human Resources,4,8,2,4,3,Maybe,Love the flexibility
+R5183,EMP1266,10-05-2026,Marketing,4,7,2,1,5,N,Need better work-life balance
+R5331,EMP1481,2026-05-10,finance,4,7,1,5,N/A,Yes,Career growth unclear
+R5044,,10-05-2026,Fin,4,9,4,4,1,Y,Compensation could improve
+R5165,EMP1234,May 2026,Sales Dept,2,5,5,1,NA,No,Need better work-life balance
+R5184,EMP1269,10-05-2026,engineering,4,7,5,1,2,Maybe,Too many meetings
+R5067,EMP1100,2026/05/12,product,1,0,5,5,4,Yes,Need better work-life balance
+R5217,EMP1325,May 2026,Fin,3,4,1,4,1,Maybe,Great team culture
+R5267,EMP1394,2026-05-10,InfoTech,4,9,4,3,4,no,Career growth unclear
+R5293,EMP1433,May 2026,Fin,4,8,5,4,4,Y,Career growth unclear
+R5036,EMP1050,May 2026,finance,4,8,3,1,4,No,Manager is supportive
+R5412,EMP1589,2026-05-10,Finance,3,5,2,1,3,Y,
+R5255,EMP1376,2026-05-10,Support,4,6,5,1,1,Yes,Too many meetings
+R5096,EMP1138,2026/05/12,Marketing,1,3,5,1,1,Y,Need better work-life balance
+R5024,EMP1030,May 2026,it,1,1,1,2,3,Y,
+R5276,EMP1408,10-05-2026,HR,4,6,4,2,2,Yes,Leadership is approachable
+R5403,EMP1579,10-05-2026,Eng,4,8,5,1,1,N,Recognition is lacking
+R5048,EMP1071,2026/05/12,sales,4,8,4,3,1,Yes,Recognition is lacking
+R5170,EMP1242,10-05-2026,Human Resource,3,7,5,1,4,yes,Manager is supportive
+R5231,,10-05-2026,Operation,2,-,NA,1,-,No,
+R5227,EMP1341,2026/05/12,Marketing,3,7,2,1,2,No,Recognition is lacking
+R5229,EMP1343,2026/05/12,marketing,5,8,3,5,,no,Good learning opportunities
+R5034,EMP1047,May 2026,Engineering,4,9,5,2,5,no,Too many meetings
+R5172,EMP1244,2026-05-10,Customer support,4,6,4,4,5,N,Love the flexibility
+R5041,EMP1059,2026/05/12,Legal & Compliance,1,1,3,4,4,Yes,Good learning opportunities
+R5294,EMP1434,May 2026,SALES,2,4,3,3,4,Maybe,
+R5270,EMP1397,2026-05-10,Customer Support,4,9,5,  ,null,Y,Need clearer goals
+R5260,,May 2026,Support,5,9,5,3,4,Maybe,Love the flexibility
+R5329,EMP1479,2026-05-10,FIN,3,7,4,5,5,Yes,Compensation could improve
+R5322,,2026-05-10,PRODUCT,4,6,4,2,3,Yes,WFH policy is great
+R5113,EMP1162,2026/05/12, Finance ,3,7,3,1,2,Y,Good learning opportunities
+R5128,EMP1183,10-05-2026,engineering,5,9,5,3,3,Y,Manager is supportive
+R5387,EMP1552,May 2026,LEGAL,5,10,1,3,2,No,Need clearer goals
+R5259,EMP1383,May 2026,Customer support,4,9,5,2,1,Yes,Happy overall
+R5367,,2026-05-10,cust support,4,7,5,2,4,Maybe,Career growth unclear
+R5402,EMP1578,2026/05/12,Customer support,3,6,4,1,-,Yes,Compensation could improve
+R5317,EMP1465,2026/05/12, Sales ,2,4,1,1,5,N,Compensation could improve
+R5083,EMP1118,2026/05/12,Ops,4,8,5,5,1,N,Love the flexibility
+R5241,EMP1359,2026-05-10,Legal & Compliance,4,8,2,4,5,yes,Leadership is approachable
+R5273,EMP1400,2026/05/12,operations,4,9,2,1,1,no,Happy overall
+R5375,EMP1534,May 2026,Prod,3,5,5,3,4,yes,Manager is supportive
+R5160,EMP1228,May 2026,ENGINEERING,3,6,5,1,2,no,Happy overall
+R5119,EMP1172,10-05-2026, Marketing,3,4,  ,4,2,No,Manager is supportive
+R5011,EMP1015,2026/05/12,Fin,3,7,3,4,5,Yes,Compensation could improve
+R5386,EMP1551,2026/05/12,InfoTech,4,6,3,5,5,Y,Leadership is approachable
+R5212,EMP1318,2026-05-10,CS,3,5,4,3,5,N,Need better work-life balance
+R5262,EMP1387,10-05-2026,Product,3,7,-,3,4,N,Career growth unclear
+R5221,EMP1330,May 2026,it,4,6,3,3,3,Yes,Workload is high
+R5042,EMP1060,May 2026,Human Resources,3,N/A,2,2,1,no,
+R5291,EMP1431,2026/05/12,finance,2,2,1,4,1,N,Too many meetings
+R5143,EMP1206,May 2026,Operations,4,6,4,5,-,N,Happy overall
+R5187,EMP1273,2026/05/12,Support,4,7,1,2,4,yes,Recognition is lacking
+R5334,EMP1484,10-05-2026,IT,1,1,1,4,4,Y,Need better work-life balance
+R5162,EMP1230,10-05-2026,ENGINEERING,3,5,5,5,2,No,Recognition is lacking
+R5278,EMP1411,2026-05-10,LEGAL,3,6,5,5,5,Yes,Leadership is approachable
+R5201,EMP1302,10-05-2026,Operation,5,8,4,1,5,Y,Need better work-life balance
+R5312,EMP1459,2026/05/12,Customer Support,5,10,1,4,5,Y,Leadership is approachable
+R5381,EMP1545,2026/05/12,marketing,1,2,4,2,1,No,Leadership is approachable
+R5216,,May 2026,Marketing,2,3,3,4,2,Maybe,Recognition is lacking
+R5152,,2026-05-10,legal,3,7,N/A,1,5,Maybe,
+R5345,EMP1496,10-05-2026,hr,2,5,1,5,2,Maybe,Good learning opportunities
+R5374,EMP1533,2026-05-10, Finance ,4,7,1,1,3,N,Career growth unclear
+R5365,EMP1523,2026/05/12,I.T.,4,9,3,1,2,yes,Recognition is lacking
+R5018,,2026/05/12,hr,2,2,2,5,5,Y,Recognition is lacking
+R5068,,2026/05/12,Human Resources,5,8,4,,5,Yes,Compensation could improve
+R5121,EMP1174,2026-05-10,Support,3,7,1,1,3,Maybe,WFH policy is great
+R5230,EMP1344,10-05-2026,H.R.,5,10,4,2,1,No,Need clearer goals
+R5107,EMP1154,May 2026,PRODUCT,4,8,2,5,3,no,Recognition is lacking
+R5047,EMP1070,May 2026,CS,4,9,1,3,3,no,Need clearer goals
+R5088,EMP1129,May 2026,PRODUCT,3,4,4,5,2,yes,Need better work-life balance
+R5045,EMP1067,May 2026,PRODUCT,2,2,4,3,5,Yes,Need clearer goals
+R5132,EMP1188,10-05-2026,product,5,10,1,5,2,no,Career growth unclear
+R5007,EMP1009,May 2026,Marketing,5,9,4,1,4,No,Good learning opportunities
+R5320,EMP1469,10-05-2026,Finance,3,4,4,4,1,Maybe,
+R5384,EMP1549,2026/05/12,cust support,4,9,4,1,2,Yes,Workload is high
+R5144,EMP1208,May 2026,Engineering,3,7,2,2,  ,yes,Happy overall
+R5189,EMP1276,2026/05/12,hr,3,6,4,3,3,Maybe,Happy overall
+R5112,,2026/05/12,LEGAL,4,9,4,4,1,No,Leadership is approachable
+R5234,EMP1349,10-05-2026,marketing,3,6,1,4,5,yes,Love the flexibility
+R5243,,May 2026,operations,2,3,2,2,3,yes,Leadership is approachable
+R5341,EMP1492,2026-05-10,Eng,3,6,2,1,3,N,Career growth unclear
+R5271,EMP1398,10-05-2026,OPS,1,0,5,3,3,N,Workload is high
+R5003,EMP1003,10-05-2026,PRODUCT,3,6,1,5,2,Yes,Manager is supportive
+R5218,,May 2026,Support,3,6,5,2,5,Yes,Leadership is approachable
+R5006,EMP1008,May 2026,Fin,1,2,4,5,3,no,
+R5134,EMP1192,2026-05-10,Sales,3,6,5,5,4,N,Manager is supportive
+R5359,EMP1513,2026/05/12,InfoTech,4,9,4,5,3,no,Happy overall
+R5017,EMP1021,2026/05/12,Product Mgmt,3,6,1,4,3,no,Compensation could improve
+R5223,EMP1332,May 2026,ENGINEERING,4,9,2,3,1,yes,Manager is supportive
+R5106,EMP1153,10-05-2026, Marketing,3,6,-,1,5,Y,Love the flexibility
+R5277,EMP1410,2026-05-10, Finance ,3,5,1,3,5,No,Workload is high
+R5385,,10-05-2026,Mktg,3,6,4,5,3,Maybe,Leadership is approachable
+R5244,EMP1364,2026/05/12,Product Mgmt,5,10,4,3,5,yes,Need clearer goals
+R5389,EMP1556,2026/05/12,marketing,4,8,1,1,5,no,Leadership is approachable
+R5104,EMP1151,10-05-2026,Product,4,8,2,1,5,No,Need clearer goals
+R5404,EMP1580,10-05-2026,Eng,3,7,3,4,1,yes,Happy overall
+R5059,EMP1086,10-05-2026,H.R.,5,10,5,1,5,No,Good learning opportunities
+R5158,EMP1226,2026-05-10,IT,3,7,2,3,2,no,Need better work-life balance
+R5209,EMP1314,May 2026,Customer support,4,9,3,5,5,Maybe,Compensation could improve
+R5163,EMP1231,10-05-2026,finance,3,6,3,3,3,yes,Workload is high
+R5127,EMP1182,2026-05-10,it,5,8,5,2,1,No,
+R5043,EMP1064,2026-05-10,Operation,4,6,1,3,2,no,Love the flexibility
+R5311,EMP1458,10-05-2026,Legal,4,8,2,2,5,N,Need better work-life balance
+R5120,EMP1173,10-05-2026,OPS,4,7,4,1,5,Yes,Career growth unclear
+R5302,EMP1447,May 2026,finance,2,5,4,3,1,no,Compensation could improve
+R5013,,May 2026,ENGINEERING,1,3,1,1,1,No,Recognition is lacking
+R5342,EMP1493,10-05-2026, Sales ,2,3,1,4,5,yes,Need better work-life balance
+R5196,EMP1288,2026-05-10,OPS,5,9,5,5,null,N,Recognition is lacking
+R5020,EMP1025,2026/05/12,Information Technology,3,5,3,4,5,yes,Compensation could improve
+R5400,EMP1574,May 2026,FIN,1,3,2,5,5,no,Happy overall
+R5415,EMP1593,2026-05-10,hr,3,7,3,1,5,no,Great team culture
+R5292,EMP1432,10-05-2026,Engg,4,9,5,2,3,Y,WFH policy is great
+R5395,EMP1567,2026/05/12, Finance ,4,7,4,1,3,N,Leadership is approachable
+R5358,EMP1512,2026-05-10,Customer support,1,3,-,5,2,no,Compensation could improve
+R5060,EMP1089,2026/05/12,Customer Support,4,7,1,3,2,yes,Manager is supportive
+R5258,EMP1382,2026/05/12,Legal,2,3,1,4,5,Yes,Need better work-life balance
+R5281,EMP1417,2026/05/12,Legal & Compliance,4,6,5,5,2,Maybe,Need better work-life balance
+R5070,EMP1103,2026-05-10,Sales,3,7,3,2,3,Maybe,Great team culture
+R5055,EMP1080,10-05-2026,marketing,5,8,4,4,3,Maybe,Great team culture
+R5138,EMP1200,2026/05/12,IT,2,2,4,5,2,yes,Manager is supportive
+R5398,,10-05-2026,Operation,4,6,4,NA,N/A,N,Too many meetings
+R5035,EMP1049,10-05-2026,H.R.,4,8,3,4,-,yes,Career growth unclear
+R5033,EMP1046,10-05-2026,Customer Support,4,6,5,1,4,No,Compensation could improve
+R5117,EMP1167,10-05-2026,Ops,2,,3,1,5,N,WFH policy is great
+R5015,EMP1019,2026-05-10,operations,4,6,4,1,,no,Good learning opportunities
+R5290,,2026/05/12,Engg,3,4,1,5,2,N,Compensation could improve
+R5012,EMP1016,2026/05/12,Ops,2,3,2,2,2,Y,Manager is supportive
+R5105,EMP1152,May 2026,Mktg,4,9,3,5,1,Y,Workload is high
+R5321,,10-05-2026,ENGINEERING,5,10,4,5,4,No,Great team culture
+R5309,EMP1455,2026-05-10,operations,3,6,1,5,4,Yes,Need clearer goals
+R5297,EMP1438,10-05-2026,Engg,4,9,4,3,1,N,Happy overall
+R5092,EMP1134,10-05-2026,IT,1,0,3,1,1,No,Recognition is lacking
+R5204,EMP1306,May 2026,IT,2,2,3,1,5,Y,Need better work-life balance
+R5353,,10-05-2026, Marketing,3,4,5,3,2,no,Career growth unclear
+R5095,EMP1137,10-05-2026,hr,2,3,2,2,4,N,Great team culture
+R5062,EMP1092,10-05-2026,Legal,1,3,5,1,5,yes,Compensation could improve
+R5125,EMP1179,2026-05-10,FIN,4,8,5,5,3,Yes,Need clearer goals
+R5303,EMP1448,May 2026,it,4,8,3,4,5,Y,Need better work-life balance
+R5226,EMP1339,10-05-2026,Prod,3,7,3,4,3,yes,Good learning opportunities
+R5369,EMP1528,10-05-2026,Product,3,5,2,3,4,Y,Need clearer goals
+R5091,EMP1133,May 2026,Human Resource,4,6,5,3,1,Yes,
+R5286,EMP1424,2026/05/12,LEGAL,3,NA,5,,1,yes,Need better work-life balance
+R5174,EMP1248,2026-05-10,Ops,4,8,3,2,3,Y,Too many meetings
+R5103,EMP1147,10-05-2026,H.R.,4,,2,2,2,Yes,Recognition is lacking
+R5414,EMP1592,May 2026,Legal,4,6,2,N/A,2,No,Love the flexibility
+R5109,EMP1156,2026-05-10,finance,3,7,1,N/A,2,Yes,Good learning opportunities
+R5150,EMP1215,2026/05/12,I.T.,4,6,1,1,-,yes,Love the flexibility
+R5203,EMP1304,2026/05/12, Finance ,4,6,5,1,4,Y,Leadership is approachable
+R5198,EMP1295,2026-05-10,Human Resource,4,6,2,3,1,Yes,Compensation could improve
+R5141,EMP1204,May 2026,legal,2,4,1,1,5,N,Manager is supportive
+R5376,EMP1535,2026/05/12,Customer Support,2,5,1,1,1,Maybe,Happy overall
+R5308,EMP1454,10-05-2026,Legal & Compliance,4,7,1,2,2,Maybe,Leadership is approachable
+R5200,EMP1300,May 2026, Marketing,2,2,N/A,5,5,Yes,WFH policy is great
+R5413,EMP1591,May 2026,Customer support,3,5,4,1,5,no,
+R5287,,May 2026, Sales ,5,10,2,2,3,yes,WFH policy is great
+R5094,EMP1136,2026/05/12,InfoTech,4,6,2,2,3,no,Too many meetings
+R5205,EMP1309,10-05-2026,Information Technology,4,8,1,5,4,Maybe,Love the flexibility
+R5409,EMP1586,May 2026, Marketing,4,9,3,1,3,no,
+R5029,EMP1038,May 2026,ENGINEERING,2,5,5,4,1,No,Happy overall
+R5280,EMP1416,May 2026,ENGINEERING,4,9,3,2,N/A,Y,Workload is high
+R5357,EMP1511,10-05-2026,Operation,4,6,5,4,2,Yes,Need clearer goals
+R5232,EMP1347,2026-05-10,IT,4,6,1,5,4,No,Manager is supportive
+R5102,,2026/05/12,Ops,3,7,1,2,1,no,Too many meetings
+R5026,,10-05-2026,Legal,4,8,3,1,N/A,N,Recognition is lacking
+R5282,EMP1418,2026/05/12,ENGINEERING,3,5,3,1,4,Y,Need clearer goals
+R5245,EMP1366,10-05-2026,Customer support,3,7,4,3,2,Yes,Need clearer goals
+R5081,EMP1116,10-05-2026,Legal,4,9,5,3,4,Y,WFH policy is great
+R5136,EMP1198,10-05-2026,SALES,5,8,1,NA,4,Maybe,Too many meetings
+R5410,EMP1587,2026-05-10,Customer Support,3,6,5,3,3,yes,WFH policy is great
+R5046,EMP1068,May 2026,Support,4,NA,3,4,3,no,Manager is supportive
+R5390,,May 2026,Engg,3,6,1,3,N/A,yes,Great team culture
+R5180,EMP1258,10-05-2026,product,1,3,1,3,,Yes,Manager is supportive
+R5279,EMP1414,2026/05/12,HR,3,7,1,1,2,no,Workload is high
+R5140,EMP1202,2026/05/12,Sales Dept,1,2,2,1,5,N,Workload is high
+R5288,,2026/05/12,Legal,2,4,3,1,2,Maybe,Happy overall
+R5009,EMP1011,2026-05-10,Mktg,4,9,5,5,N/A,N,Love the flexibility
+R5370,,2026/05/12,Engg,5,8,3,4,4,no,Compensation could improve
+R5347,,2026-05-10,PRODUCT,4,7,2,2,3,Yes,Leadership is approachable
+R5265,EMP1391,2026-05-10,Product Mgmt,3,4,3,4,4,N,Recognition is lacking
+R5197,,2026/05/12,CS,4,7,5,5,1,Maybe,Compensation could improve
+R5366,EMP1525,10-05-2026,Engg,5,10,,1,2,Maybe,Career growth unclear
+R5225,EMP1334,May 2026,FIN,4,9,4,2,1,Y,Manager is supportive
+R5350,EMP1503,10-05-2026, Marketing,3,6,1,N/A,2,yes,Need better work-life balance
+R5021,EMP1026,2026-05-10,MARKETING,4,8,5,4,1,no,Love the flexibility
+R5016,EMP1020,2026/05/12,I.T.,5,8,1,1,3,No,Manager is supportive
+R5284,EMP1422,2026/05/12,Legal & Compliance,2,5,  ,2,4,no,Need clearer goals
+R5236,EMP1352,May 2026,Engineering,5,10,4,4,1,No,Workload is high
+R5040,,10-05-2026,Product Mgmt,2,4,2,4,5,N,Great team culture
+R5298,EMP1439,10-05-2026,InfoTech,1,0,4,1,2,N,Recognition is lacking
+R5052,EMP1077,May 2026,Legal,4,8,5,,2,Y,Manager is supportive
+R5199,EMP1299,May 2026,H.R.,4,7,3,5,3,Yes,Need better work-life balance
+R5098,EMP1140,10-05-2026,IT,4,7,null,2,3,no,
+R5014,EMP1018,10-05-2026,Engineering,3,7,1,-,2,No,Happy overall
+R5373,EMP1532,2026-05-10,Fin,3,5,3,5,2,Yes,Love the flexibility
+R5063,EMP1093,2026-05-10,engineering,4,7,1,5,4,Yes,Career growth unclear
+R5299,EMP1440,10-05-2026,Sales Dept,4,9,2,5,3,Y,Great team culture
+R5313,EMP1460,2026-05-10,OPS,5,10,2,4,5,Yes,Happy overall
+R5416,EMP1594,10-05-2026,Fin,5,10,3,4,3,Yes,Need better work-life balance
+R5146,EMP1210,May 2026,Finance,2,2,5,1,5,N,Manager is supportive
+R5256,EMP1378,10-05-2026,Engg,3,4,1,2,4,Maybe,Great team culture
+R5111,EMP1160,May 2026,Prod,3,7,3,4,3,Yes,Recognition is lacking
+R5266,,May 2026,finance,1,1,3,1,4,Y,
+R5022,EMP1027,2026-05-10,Marketing,1,0,2,2,1,N,Need clearer goals
+R5175,EMP1249,2026-05-10,LEGAL,2,3,2,1,3,Y,Happy overall
+R5164,EMP1233,May 2026,LEGAL,5,9,4,4,1,Y,Recognition is lacking
+R5326,EMP1476,May 2026,Information Technology,5,10,1,5,3,Yes,Manager is supportive
+R5285,EMP1423,2026/05/12,SALES,5,8,2,5,2,Maybe,Good learning opportunities
+R5377,EMP1539,2026-05-10,Engineering,4,9,5,5,3,Yes,Workload is high
+R5149,EMP1213,2026/05/12,OPS,4,8,3,4,3,Maybe,Workload is high
+R5126,EMP1181,2026/05/12,LEGAL,2,5,2,5,4,Yes,Manager is supportive
+R5251,EMP1372,10-05-2026,Engineering,2,3,1,5,3,N,Too many meetings
+R5408,EMP1585,2026/05/12,Prod,3,6,2,2,4,yes,
+R5351,EMP1504,2026/05/12,Marketing,3,5,NA,3,5,Y,Recognition is lacking
+R5050,EMP1074,2026-05-10,cust support,1,3,4,3,5,Maybe,Too many meetings
+R5301,EMP1445,10-05-2026,MARKETING,4,7,3,1,2,Maybe,Great team culture
+R5352,EMP1505,10-05-2026,OPS,4,7,4,4,2,No,Compensation could improve
+R5129,EMP1184,2026-05-10,Eng,4,9,5,2,5,Y,Good learning opportunities
+R5419,EMP1597,2026/05/12,Eng,4,9,-,5,1,N,Love the flexibility
+R5383,,May 2026,Human Resources,3,  ,2,2,4,N,Love the flexibility
+R5324,EMP1474,2026/05/12,Operation,3,6,5,3,1,no,Career growth unclear
+R5154,EMP1221,2026/05/12,Sale,4,7,2,5,4,Maybe,Leadership is approachable
+R5001,,May 2026, Sales ,3,4,2,5,1,No,Workload is high
+R5228,EMP1342,10-05-2026,Legal,3,5,5,2,,N,Manager is supportive
+R5319,,2026-05-10,Support,5,10,4,5,NA,Maybe,
+R5335,EMP1485,2026/05/12,Engineering,2,2,3,2,4,Yes,Manager is supportive
+R5123,EMP1176,2026-05-10,ENGINEERING,3,6,1,2,2,Y,Love the flexibility
+R5086,EMP1123,2026-05-10,OPS,3,4,2,1,3,no,Need better work-life balance
+R5405,EMP1582,2026/05/12,Law,1,2,4,3,2,No,Love the flexibility
+R5100,EMP1143,2026/05/12,Information Technology,4,8,4,4,3,Maybe,Career growth unclear
+R5061,EMP1091,2026-05-10,HR,4,7,3,5,1,N,Recognition is lacking
+R5418,EMP1596,10-05-2026,Product,4,7,4,3,1,no,Manager is supportive
+R5272,EMP1399,May 2026,MARKETING,3,5,5,3,4,N,Too many meetings
+R5080,EMP1115,10-05-2026,Customer Support,1,2,5,3,2,Maybe,Good learning opportunities
+R5023,EMP1028,May 2026,Prod,3,4,1,2,3,No,Compensation could improve
+R5207,EMP1311,2026-05-10,cust support,2,3,1,2,3,Yes,Career growth unclear
+R5210,,2026/05/12,Information Technology,2,4,4,3,3,N,Manager is supportive
+R5051,EMP1076,May 2026,Human Resource,3,7,4,2,4,no,Workload is high
+R5354,EMP1507,10-05-2026,Support,2,5,5,2,3,yes,Need better work-life balance
+R5195,EMP1287,2026/05/12,I.T.,3,7,3,5,2,Y,Too many meetings
+R5344,EMP1495,May 2026,Mktg,4,9,5,2,1,Y,Recognition is lacking
+R5155,,2026/05/12,Fin,4,6,5,5,2,No,Love the flexibility
+R5307,,2026/05/12,product,4,NA,5,1,4,yes,Love the flexibility
+R5249,EMP1370,2026-05-10,Prod,4,7,2,2,2,Maybe,Happy overall
+R5177,EMP1253,10-05-2026,Legal & Compliance,4,8,4,5,5,Maybe,Great team culture
+R5399,EMP1573,May 2026,IT,5,10,1,1,5,no,Career growth unclear
+R5400,EMP1574,May 2026,FIN,1,3,2,5,5,no,Happy overall
+R5283,EMP1420,2026/05/12,marketing,5,9,5,  ,4,N,
+R5179,EMP1256,2026/05/12,Human Resources,1,  ,4,3,2,no,Need clearer goals
+R5191,EMP1278,10-05-2026,Product Mgmt,4,9,3,3,3,no,Compensation could improve
+R5362,EMP1517,May 2026,Law,3,6,2,2,3,Y,Career growth unclear
+R5361,EMP1516,May 2026, Sales ,5,8,3,N/A,1,Maybe,Career growth unclear
+R5075,EMP1109,10-05-2026,Prod,3,4,5,2,1,No,Recognition is lacking
+R5122,EMP1175,2026/05/12,Mktg,2,2,2,  ,4,N,Love the flexibility
+R5078,EMP1113,May 2026,H.R.,3,5,5,3,2,No,Recognition is lacking
+R5161,EMP1229,2026/05/12,product,4,6,5,2,5,N,Need better work-life balance
+R5318,EMP1467,10-05-2026,I.T.,3,4,5,1,2,Y,Manager is supportive
+R5110,EMP1158,May 2026,MARKETING,3,4,5,1,2,Yes,Compensation could improve
+R5355,EMP1508,2026-05-10,Law,3,6,3,2,5,Maybe,Manager is supportive
+R5192,,10-05-2026,Prod,4,9,5,5,5,Yes,Career growth unclear
+R5420,EMP1599,2026-05-10,Legal & Compliance,4,6,3,5,3,N,Too many meetings
+R5169,,2026/05/12,engineering,2,4,1,2,2,Maybe,Workload is high
+R5274,EMP1402,May 2026,PRODUCT,2,3,3,5,4,yes,Great team culture
+R5202,EMP1303,2026-05-10,HR,3,5,3,3,1,No,Need better work-life balance
+R5049,EMP1072,2026/05/12,Prod,3,6,4,2,5,N,WFH policy is great
+R5159,EMP1227,2026-05-10, Marketing,4,6,4,5,2,yes,WFH policy is great
+R5397,EMP1569,May 2026,Operation,5,10,2,2,1,yes,Need better work-life balance
+R5325,EMP1475,2026/05/12,sales,3,4,2,4,4,no,Leadership is approachable
+R5332,EMP1482,2026/05/12,marketing,4,6,2,1,1,Yes,Good learning opportunities
+R5139,,2026-05-10,FIN,3,6,1,3,4,no,Too many meetings
+R5176,EMP1250,10-05-2026,it,3,5,3,5,5,N,Love the flexibility
+R5115,EMP1164,10-05-2026,I.T.,4,9,4,1,5,yes,Compensation could improve
+R5054,,May 2026,CS,4,9,2,4,4,Yes,Need clearer goals
+R5131,EMP1187,2026/05/12,Marketing,5,10,3,4,5,no,Compensation could improve
+R5206,EMP1310,10-05-2026,Product Mgmt,3,4,  ,4,1,no,Need better work-life balance
+R5406,EMP1583,10-05-2026,Eng,4,7,5,1,2,No,Great team culture
+R5257,,2026/05/12,Mktg,5,10,4,4,1,Maybe,Great team culture
+R5240,EMP1357,10-05-2026,IT,5,9,3,5,5,no,Recognition is lacking
+R5188,EMP1274,10-05-2026,operations,4,9,5,4,1,N,Love the flexibility
+R5181,EMP1261,2026-05-10,it,5,10,2,1,null,no,Great team culture
+R5089,EMP1130,2026/05/12,FIN,4,9,5,4,5,yes,Need better work-life balance
+R5069,EMP1102,2026/05/12,HR,4,7,3,2,5,Y,Manager is supportive
+R5248,EMP1369,May 2026,Prod,5,8,5,2,5,Y,Great team culture
+R5411,EMP1588,May 2026,IT,4,9,4,4,1,Yes,Recognition is lacking
+R5392,EMP1562,May 2026,operations,4,8,5,2,1,Maybe,Need clearer goals
+R5368,,2026/05/12,engineering,2,4,2,2,3,Maybe,Too many meetings
+R5338,EMP1489,2026/05/12,HR,4,6,2,1,2,Maybe,Need clearer goals
+R5037,EMP1052,2026/05/12,Ops,4,8,3,5,5,No,
+R5380,EMP1543,2026-05-10,Operation,4,8,1,2,NA,Maybe,Happy overall
+R5391,EMP1561,2026-05-10,InfoTech,4,6,4,5,3,no,Happy overall
+R5421,EMP1600,2026/05/12,Prod,2,2,2,2,3,no,Too many meetings
+R5315,,2026/05/12,CS,1,  ,3,5,1,No,Great team culture
+R5148,EMP1212,10-05-2026,Support,3,4,5,4,3,Y,Workload is high
+R5118,EMP1171,2026-05-10,Information Technology,1,1,3,3,3,no,Great team culture
+R5233,EMP1348,2026/05/12,Legal,4,8,3,5,4,Maybe,WFH policy is great
+R5237,EMP1354,2026-05-10,Product Mgmt,4,9,2,1,5,no,Great team culture
+R5130,EMP1186,2026-05-10,Legal & Compliance,3,7,2,3,3,no,Happy overall
+R5330,EMP1480,2026-05-10,hr,5,8,4,2,2,Yes,WFH policy is great
+R5171,EMP1243,May 2026,Sales,3,6,2,3,3,yes,Career growth unclear
+R5382,,10-05-2026,marketing,3,7,1,5,3,N,Too many meetings
+R5057,EMP1082,2026/05/12,Operations,3,7,3,3,3,No,Need clearer goals
+R5025,EMP1031,10-05-2026,InfoTech,3,6,2,2,2,No,Recognition is lacking
+R5340,EMP1491,2026-05-10,legal,3,5,3,2,2,yes,WFH policy is great
+R5027,EMP1033,2026-05-10,Product,4,7,4,1,3,yes,Manager is supportive
+R5064,EMP1094,2026-05-10,Engg,3,5,5,1,3,Maybe,Leadership is approachable
+R5239,EMP1356,2026/05/12,HR,4,8,1,2,,Y,Compensation could improve
+R5238,EMP1355,May 2026,engineering,4,7,2,1,5,N,Manager is supportive
+R5304,EMP1449,May 2026,Engg,1,2,2,1,4,No,Workload is high
+R5185,EMP1270,10-05-2026,I.T.,4,8,5,3,4,No,Too many meetings
+R5417,EMP1595,2026/05/12,Information Technology,4,8,2,3,2,yes,Love the flexibility
+R5178,EMP1255,May 2026,Support,5,8,3,1,4,no,Manager is supportive
+R5058,EMP1084,2026-05-10,H.R.,5,10,null,2,1,no,WFH policy is great
+R5153,EMP1220,10-05-2026,Marketing,3,4,null,4,,Yes,Good learning opportunities
+R5124,EMP1177,2026/05/12,IT,5,10,4,5,5,Maybe,Leadership is approachable
+R5356,EMP1509,May 2026,Legal,3,5,3,5,5,yes,Recognition is lacking
+R5208,EMP1312,2026-05-10,Human Resource,4,9,3,3,4,Yes,Great team culture
+R5250,EMP1371,2026/05/12,Information Technology,4,9,NA,4,2,N,WFH policy is great
+R5028,EMP1037,2026/05/12,Mktg,2,3,1,2,1,Yes,Good learning opportunities
+R5226,EMP1339,10-05-2026,Prod,3,7,3,4,3,yes,Good learning opportunities
+R5394,EMP1565,10-05-2026,FIN,4,7,1,2,5,No,
+R5137,EMP1199,2026-05-10,sales,5,  ,3,5,5,Maybe,WFH policy is great
+R5299,EMP1440,10-05-2026,Sales Dept,4,9,2,5,3,Y,Great team culture
+R5002,EMP1002,10-05-2026,Customer support,5,8,4,3,2,yes,WFH policy is great
+R5228,EMP1342,10-05-2026,Legal,3,5,5,2,,N,Manager is supportive
+R5073,EMP1107,2026-05-10,Support,4,8,3,5,1,Y,Recognition is lacking
+R5090,EMP1131,2026-05-10,LEGAL,4,8,2,1,1,yes,Workload is high
+R5289,EMP1428,May 2026,Human Resource,3,7,2,2,1,Y,Leadership is approachable
+R5211,EMP1316,2026/05/12,legal,3,7,3,1,1,Y,Great team culture
+R5173,EMP1245,May 2026, Finance ,5,10,2,4,3,yes,Recognition is lacking
+R5053,,May 2026,Marketing,4,8,5,3,3,no,Great team culture
+R5253,,May 2026,hr,2,2,3,5,5,no,Too many meetings
+R5337,EMP1488,2026/05/12,Operation,3,4,2,1,1,no,Good learning opportunities
+R5242,,2026-05-10,MARKETING,2,4,2,4,4,N,Leadership is approachable
+R5275,EMP1405,2026-05-10,Operations,2,5,4,3,1,yes,Too many meetings
+R5222,EMP1331,2026/05/12,Operation,5,8,5,3,2,N,Workload is high
+R5393,EMP1563,May 2026,Customer Support,2,5,,4,4,Yes,Great team culture
+R5114,EMP1163,10-05-2026,Marketing,2,4,1,N/A,4,No,Compensation could improve
+R5157,EMP1224,2026/05/12, Marketing,3,4,2,3,3,Maybe,Workload is high
+R5327,EMP1477,2026/05/12,Legal,4,8,4,2,2,Yes,Too many meetings
+R5108,EMP1155,10-05-2026,Human Resource,3,4,4,3,1,yes,Good learning opportunities
+R5363,EMP1518,May 2026,Sales,5,10,4,5,2,yes,Great team culture
+R5407,EMP1584,2026/05/12,MARKETING,3,6,4,5,3,Maybe,Compensation could improve
+R5333,EMP1483,2026/05/12,SALES,5,8,5,5,5,yes,Recognition is lacking
+R5135,EMP1196,May 2026,Mktg,2,3,5,4,1,N,Need clearer goals
+R5314,EMP1461,2026-05-10, Marketing,4,7,4,1,4,no,Career growth unclear
+R5372,EMP1531,2026/05/12,Sales Dept,4,7,3,1,2,no,Career growth unclear
+R5156,EMP1223,10-05-2026,Marketing,4,9,2,3,1,N,Love the flexibility
+R5167,EMP1236,2026-05-10,Support,4,8,2,3,2,N,Leadership is approachable
+R5186,EMP1271,2026-05-10,H.R.,2,3,2,4,4,N,Need clearer goals
+R5010,EMP1012,10-05-2026,ENGINEERING,3,4,4,3,4,yes,WFH policy is great
+R5247,EMP1368,May 2026,Legal & Compliance,1,0,3,2,2,no,Good learning opportunities
+R5019,EMP1024,10-05-2026,Sale,4,9,2,1,2,Yes,Too many meetings

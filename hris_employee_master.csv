@@ -1,0 +1,619 @@
+Employee_ID,Full_Name,Gender,Date_of_Birth,Department,Job_Title,Job_Level,Location,Hire_Date,Manager_ID,Email,Employment_Status
+EMP1020,Sai Gupta,M,1996-04-27,IT,Manager,L4,hyderabad,"May 26, 2022",EMP1476,sai.gupta@acmecorp.com,Active
+EMP1027,Siddharth Kapoor,M,11/26/1979,Marketing,Trainee,L1,Noida,24/12/2023,EMP1441,siddharth.kapoor@acmecorp.com,Active
+EMP1209,Ishaan Gupta,m,13-Dec-83,InfoTech,Associate,L1,gurugram,"Nov 15, 2023",EMP1551,ishaan.gupta@acmecorp.com,Active
+EMP1550,Aditya Gupta,Male,  ,Marketing,Analyst,L1,Bangalore,"Jun 13, 2021",EMP1196,aditya.gupta@acmecorp.com,Active
+EMP1140,Nikhil Gupta,M,09/04/1981,Information Technology,Principal,L5,Madras,04/22/2016,EMP1306,nikhil.gupta@acmecorp.com,Active
+EMP1034,Ankit Gupta,Male,01/09/2001,human resources,Executive,L2,PUN,29-06-2021,EMP1137,ankit.gupta@acmecorp.com,Active
+EMP1416,Nisha Saxena,Female,1995-09-05,Engg,Analyst,L1,Bangalore,24-Jun-15,EMP1228,nisha.saxena@acmecorp.com,Active
+EMP1147,  Sandeep Reddy  ,male,1981-06-28,HR,Sr. Associate,L2,Gurugram,09-Feb-18,EMP1489,sandeep.reddy@acmecorp.com,Active
+EMP1321,Mohit Mehta,M,17/12/1990, Sales ,Specialist,L3,New Delhi,07/23/2017,EMP1475,mohit.mehta@acmecorp.com,Active
+EMP1249,PRIYA PILLAI,F,02/02/1990,Legal & Compliance,Sr. Analyst,L2,Bombay,2021-08-28,EMP1473,priya.pillai@acmecorp.com,Active
+EMP1065,Kabir Mishra,-,"May 20, 1998",i.t.,Sr. Associate,L2,mumbai,2023-08-03,EMP1588,kabir.mishra@acmecorp.com,Active
+EMP1299,Aadhya Chopra,f,09-Sep-75,Human Resource,Sr. Specialist,L4,Mumbai,09/24/2025,EMP1060,aadhya.chopra@acmecorp.com,Active
+EMP1467,  Ananya Ghosh  ,Female,"Aug 08, 1986",Information Technology,Specialist,L3,Noida,31-10-2016,EMP1136,ananya.ghosh@acmecorp.com,Active
+EMP1061,Diya Jain,F,01-Apr-75,cust support,Sr. Associate,L2,hyderabad,05/11/2022,EMP1296,diya.jain@acmecorp.com,Active
+EMP1587,Aarav Menon,M,07-Oct-98,cust support,Sr. Analyst,L2,gurugram,10/28/2022,EMP1260,AARAV.MENON@ACMECORP.COM,Active
+EMP1442,Yash Sharma,m,1977-05-27,cust support,Sr. Manager,L5,Madras,05-Oct-16,EMP1046,yash.sharma@acmecorp.com,Active
+EMP1374,Aryan Jain,M,1984-07-28,H.R.,Sr. Associate,L2,Bengaluru,"Jan 05, 2015",EMP1299,aryan.jain@acmecorp.com,Active
+EMP1309,Aadhya Bose,female,19-Nov-96,it,Executive,L2,New Delhi,05/24/2022,EMP1215,aadhya.bose@acmecorp.com,Active
+EMP1477,Sandeep Jain,Male,25 Dec 1998,LEGAL,Sr. Specialist,L4,PUN,09/12/2022,EMP1517,sandeep.jain@acmecorp.com,Active
+EMP1028,Diya Reddy,-,02 Oct 1995,Prod,Sr. Analyst,L2,Hyderabad,14 Feb 2018,EMP1229,diya.reddy@acmecorp.com,Active
+EMP1073,Ishaan Ghosh,male,06/29/1984,IT,Analyst,L1,Madras,02 Sep 2018,EMP1595,ishaan.ghosh@acmecorp.com,Active
+EMP1015,Divya Bose,female,01 Feb 1999,fin,Director,L6,Bangalore,24-Aug-22,,divya.bose@acmecorp.com,Active
+EMP1177,Mohit Kapoor,M,27-04-2000,IT,Executive,L2,delhi,21/08/2022,EMP1313,mohit.kapoor@acmecorp.com,Active
+EMP1148,Rajesh Iyer,M,1991-01-26,ENGINEERING,Associate,L1,Hyd,2015-03-02,EMP1208,rajesh.iyer@acmecorp.com,Active
+EMP1336,Nisha Saxena,F,25/05/1997,FIN,Manager,L4,chennai,19-07-2022,EMP1594,nisha.saxena@acmecorp.com,Active
+EMP1251,Neha Agarwal,Female,15-Apr-96,MARKETING,AVP,L6,Gurugram,2021-09-10,,neha.agarwal@acmecorp.com,Active
+EMP1152,Tara Agarwal,female,16-Aug-78,Marketing,Sr. Analyst,L2,BLR,31/01/2025,EMP1297,tara.agarwal@acmecorp.com,Active
+EMP1207,Pari Mishra,Female,"Oct 21, 1990",marketing,Sr. Specialist,L4,Hyderabad,01/07/2015,EMP1502,pari.mishra@acmecorp.com,Active
+EMP1599,Riya Jain,F,1975-06-25,Law,Associate,L1,Delhi,04/12/2019,EMP1249,riya.jain@acmecorp.com,Active
+EMP1341,Reyansh Sharma,m,"Oct 13, 1991",marketing,Trainee,L1,pune,2019-12-31,EMP1006,reyansh.sharma@acmecorp.com,Active
+EMP1494,Karan Iyer,m,07/11/1979,product,Consultant,L3,Gurugram,"Jun 04, 2022",EMP1463,karan.iyer@acmecorp.com,Active
+EMP1070,Myra Pandey,f,1984-11-04,Customer Support,Sr. Specialist,L4,Pune,22-Jun-20,EMP1318,myra.pandey@acmecorp.com,Active
+EMP1089,Riya Nair,female,30-10-1999,CUST SUPPORT,Specialist,L3,noida,04/22/2020,EMP1070,riya.nair@acmecorp.com,Active
+EMP1275,Meera Agarwal,Female,26 Mar 1988,product,Principal,L5,BLR,03/01/2022,EMP1364,meera.agarwal@acmecorp.com,Active
+EMP1523,Mohit Menon,Male,"May 17, 1997",IT,Executive,L2,hyderabad,22 Oct 2025,EMP1270,mohit.menon@acmecorp.com,Active
+EMP1230,Krishna Bose,m,11/02/1985,engineering,Sr. Associate,L2,noida,06/25/2025,EMP1538,KRISHNA.BOSE@ACMECORP.COM,Active
+EMP1532,Vihaan Reddy,m,"Mar 29, 1986",fin,Manager,L4,Bombay,31-08-2022,EMP1015,vihaan.reddy@acmecorp.com,Active
+EMP1099,Gaurav Mishra,M,"Aug 23, 1978",MARKETING,Sr. Manager,L5,PUN,19 Dec 2017,EMP1006,gaurav.mishra@acmecorp.com,Active
+EMP1589,Tara Kumar,f,"Nov 02, 2001",Fin,Sr. Associate,L2,Bengaluru,03/06/2018,EMP1553,tara.kumar@acmecorp.com,Active
+EMP1088,MANISH PANDEY,male,10/10/1975,HUMAN RESOURCE,Consultant,L3,delhi,10-Jan-20,EMP1276,manish.pandey@acmecorp.com,Active
+EMP1251,NEHA AGARWAL,female,15 Apr 1996, Marketing,AVP,L6,Gurgaon,10-09-2021,,neha.agarwal@acmecorp.com,Active
+EMP1479,Ishaan Mishra,M,1990-01-21,finance,Consultant,L3,hyderabad,14 Aug 2025,EMP1179,ishaan.mishra@acmecorp.com,Active
+EMP1543,Neha Mehta,f,05/25/1975,operations,Trainee,L1,delhi,18 Apr 2021,EMP1082,NEHA.MEHTA@ACMECORP.COM,Active
+EMP1191,Gaurav Kumar,M,09 Jan 2003,legal & compliance,Sr. Associate,L2,Hyderabad,2024-04-28,EMP1427,gaurav.kumar@acmecorp.com,Active
+EMP1137,Arjun Kumar,M,1992-09-12,Human Resources,Sr. Specialist,L4,Noida,"Jan 05, 2016",EMP1060,arjun.kumar@acmecorp.com,Active
+EMP1018,Ankit Reddy,M,1989-07-16,engineering,Sr. Associate,L2,gurugram,19 Sep 2021,EMP1189,ankit.reddy@acmecorp.com,Active
+EMP1214,TARA BHATIA,F,16/09/1989,engineering,Sr. Analyst,L2,Bengaluru,"Nov 24, 2015",EMP1430,tara.bhatia@acmecorp.com,Active
+EMP1458,Amit Chauhan,m,14-06-1981,Legal & Compliance,Sr. Associate,L2,Mumbai,09/07/2019,EMP1298,amit.chauhan@acmecorp.com,Active
+EMP1257,Ananya Malhotra,F,19-09-1996,Product,Sr. Analyst,L2,Mumbai,"Nov 03, 2021",EMP1534,ananya.malhotra@acmecorp.com,Active
+EMP1129,Riya Agarwal,f,10-May-01,PRODUCT,Analyst,L1,noida,2026-01-28,EMP1275,riya.agarwal@acmecorp.com,Active
+EMP1539,Manish Iyer,m,1995-12-02,ENGG,Analyst,L1,gurugram,15 Sep 2018,EMP1579,manish.iyer@acmecorp.com,Active
+EMP1030,Kabir Joshi,Male,1992-01-01,IT,Sr. Analyst,L2,Gurugram,11/05/2016,EMP1595,KABIR.JOSHI@ACMECORP.COM,Active
+EMP1433,Kavya Rao,F,11-09-2000, FINANCE ,Trainee,L1,Gurugram,22/08/2025,EMP1156,kavya.rao@acmecorp.com,Active
+EMP1538,Siddharth Gupta,Male,1994-03-22,ENGINEERING,Director,L6,Madras,2015-06-16,,siddharth.gupta@acmecorp.com,Active
+EMP1462,Navya Mishra,F,1984-06-25,CS,Team Lead,L3,Pune,15-12-2019,EMP1311,NAVYA.MISHRA@ACMECORP.COM,Active
+EMP1264,Yash Chopra,m,08-Sep-99,MARKETING,Team Lead,L3,Gurugram,2025-10-25,EMP1503,yash.chopra@acmecorp.com,Active
+EMP1487,Gaurav Joshi,M,10-Sep-76,Customer support,Sr. Analyst,L2,Chennai,"Jan 20, 2015",EMP1272,gaurav.joshi@acmecorp.com,Active
+EMP1056,Isha Agarwal,f,31/07/1999,Customer support,Team Lead,L3,mumbai,22-07-2019,EMP1115,isha.agarwal@acmecorp.com,Active
+EMP1507,  Rahul Saxena  ,Male,1977-08-18,CS,Team Lead,L3,Bangalore,"Jun 26, 2016",EMP1442,rahul.saxena@acmecorp.com,Active
+EMP1284,Ananya Pandey,Female,1992-02-27,Engineering,Sr. Specialist,L4,Noida,"Feb 18, 2026",EMP1372,ananya.pandey@acmecorp.com,Active
+EMP1023,Krishna Nair,male,17/11/1984,HR,Associate,L1,PUN,07 Aug 2021,EMP1276,krishna.nair@acmecorp.com,Active
+EMP1081,Pooja Das,,1993-11-04,cust support,Team Lead,L3,Noida,21-Feb-15,EMP1578,pooja.das@acmecorp.com,Active
+EMP1475,Kunal Nair,M,11-Apr-81,SALES,Sr. Specialist,L4,Noida,2022-08-20,EMP1045,kunal.nair@acmecorp.com,Active
+EMP1217,Varun Kapoor,Male,25 May 1976,Customer support,Executive,L2,hyderabad,2025-09-07,EMP1376,varun.kapoor@acmecorp.com,Active
+EMP1381,Ishaan Nair,Male,15-03-1976,Fin,Team Lead,L3,mumbai,26-09-2023,EMP1015,ISHAAN.NAIR@ACMECORP.COM,Active
+EMP1248,Aditya Kumar,m,"Feb 15, 1998",Operations,Sr. Specialist,L4,Hyd,"Oct 19, 2021",EMP1213,aditya.kumar@acmecorp.com,Active
+EMP1051,Vivaan Singh,m,05 Oct 2001,Fin,Analyst,L1,Gurgaon,20/03/2016,EMP1594,vivaan.singh@acmecorp.com,Active
+EMP1388,Aadhya Saxena,f,"Aug 16, 1994",ENGINEERING,Sr. Analyst,L2,Bangalore,06/24/2018,EMP1014,AADHYA.SAXENA@ACMECORP.COM,Active
+EMP1580,Deepak Chauhan,Male,02/09/2000,ENGINEERING,Trainee,L1,Gurgaon,27 Dec 2024,EMP1579,DEEPAK.CHAUHAN@ACMECORP.COM,Active
+EMP1551,Isha Patel,f,21-Jun-92,it,Specialist,L3,noida,11-03-2015,EMP1136,isha.patel@acmecorp.com,Active
+EMP1101,Riya Verma,F,21 Jun 1985,H.R.,Analyst,L1,New Delhi,"Oct 19, 2015",EMP1128,-,Active
+EMP1504,Dev Singh,Male,03/17/1981, Marketing,Manager,L4,gurugram,21-Jul-24,EMP1251,dev.singh@acmecorp.com,Active
+EMP1349,Aadhya Iyer,f,15/08/1989,marketing,Consultant,L3,Hyd,2019-02-07,EMP1399,aadhya.iyer@acmecorp.com,Active
+EMP1478,Rahul Pillai,male,"May 19, 1979",operations,Sr. Associate,L2,Hyd,18-04-2018,EMP1426,rahul.pillai@acmecorp.com,Active
+EMP1425,Rajesh Sinha,male,17 Oct 1982, Sales ,Manager,L4,chennai,12/24/2018,EMP1234,rajesh.sinha@acmecorp.com,Active
+EMP1050,  Arjun Pandey  ,Male,20-01-1999,finance,Executive,L2,Madras,"Aug 15, 2022",EMP1304,arjun.pandey@acmecorp.com,Active
+EMP1510,Isha Malhotra,female,1998-07-17,Sale,Trainee,L1,Noida,20 Feb 2015,EMP1199,isha.malhotra@acmecorp.com,Active
+EMP1273,Aarav Iyer,male,2001-02-16,Support,Analyst,L1,Noida,21-05-2018,EMP1507,aarav.iyer@acmecorp.com,Active
+EMP1483,  Myra Joshi  ,F,1983-12-26,sales,Manager,L4,hyderabad,16-02-2026,EMP1267,myra.joshi@acmecorp.com,Active
+EMP1260,Kavya Menon,F,"Nov 26, 1987",Customer support,Manager,L4,Mumbai,2015-06-22,EMP1046,kavya.menon@acmecorp.com,Active
+EMP1473,Sneha Das,Female,1977-11-11,LEGAL,Specialist,L3,Bangalore,27-May-20,EMP1517,sneha.das@acmecorp.com,Active
+EMP1330,Aryan Kapoor,Male,1981-01-28,IT,Team Lead,L3,New Delhi,"Mar 14, 2016",EMP1476,aryan.kapoor@acmecorp.com,Active
+EMP1569,  Sai Patel  ,m,18/07/2002,Ops,Executive,L2,Pune,2024-07-05,EMP1540,sai.patel@acmecorp.com,Active
+EMP1136,Kabir Iyer,M,"Mar 01, 1980",I.T.,AVP,L6,noida,01/08/2024,,kabir.iyer@acmecorp.com,Active
+EMP1392,Dev Pandey,m,NA,FINANCE,Team Lead,L3,Gurgaon,04-10-2018,EMP1015,dev.pandey@acmecorp.com,Active
+EMP1087,Navya Das,f,"Mar 25, 1993",Sales,Sr. Associate,L2,Bangalore,"Sep 15, 2017",EMP1412,navya.das@acmecorp.com,Active
+EMP1067,Priya Menon,Female,1981-11-08,PRODUCT,Associate,L1,PUN,18-04-2019,EMP1021,priya.menon@acmecorp.com,Active
+EMP1338,Nisha Bhatia,Female,"Aug 25, 1976",infotech,Consultant,L3,Chennai,04/02/2021,EMP1241,nisha.bhatia@acmecorp.com,Active
+EMP1471,Yash Jain,m,04/21/1986,FINANCE,Sr. Analyst,L2,Noida,2020-02-24,EMP1106,yash.jain@acmecorp.com,Active
+EMP1060,  Vivaan Verma  ,Male,04/02/2003,H.R.,Director,L6,delhi,25-08-2019,,vivaan.verma@acmecorp.com,Active
+EMP1227,  Gaurav Menon  ,male,1993-06-05, Marketing,Analyst,L1,delhi,2020-11-23,EMP1461,gaurav.menon@acmecorp.com,Active
+EMP1043,Dev Malhotra,male,17 May 1978,Prod,Consultant,L3,Gurgaon,03 Apr 2016,EMP1364,dev.malhotra@acmecorp.com,Active
+EMP1584,Ankit Chauhan,M,29-09-1975, MARKETING,Analyst,L1,hyderabad,2016-03-20,EMP1436,ankit.chauhan@acmecorp.com,Active
+EMP1455,Meera Das,f,2002-12-13,OPS,Sr. Specialist,L4,gurugram,27/10/2023,EMP1064,meera.das@acmecorp.com,Active
+EMP1262,Navya Pillai,Female,28/04/2001,Product,Team Lead,L3,Bangalore,11/26/2021,EMP1499,navya.pillai@acmecorp.com,Active
+EMP1201,Sai Sharma,male,04 Dec 1987,Finance,Associate,L1,Madras,31-Mar-16,EMP1446,sai.sharma@acmecorp.com,Active
+EMP1440,Aditya Rao,null,19-08-1982,sales,Sr. Associate,L2,Bengaluru,11/01/2018,EMP1321,aditya.rao@acmecorp.com,Active
+EMP1109,Varun Patel,m,02-07-1989,Prod,Associate,L1,Noida,10/30/2017,EMP1229,VARUN.PATEL@ACMECORP.COM,Active
+EMP1032,Aadhya Verma,Female,04/01/1977,Legal,Team Lead,L3,Noida,2015-08-23,EMP1424,aadhya.verma@acmecorp.com,Active
+EMP1513,Vikram Ghosh,,20/01/1997,I.T.,Manager,L4,Bengaluru,05 Jun 2023,EMP1476,vikram.ghosh@acmecorp.com,Active
+EMP1253,Suresh Kapoor,m,12/11/1985,Legal,Sr. Specialist,L4,hyderabad,19 Mar 2024,EMP1401,suresh.kapoor@acmecorp.com,Active
+EMP1157,Sai Joshi,Male,09-Sep-77,MARKETING,Specialist,L3,hyderabad,"Mar 28, 2021",EMP1006,sai.joshi@acmecorp.com,Active
+EMP1297,Neha Kapoor,f,07/18/1983,Marketing,Principal,L5,Bangalore,02-Jan-21,EMP1006,neha.kapoor@acmecorp.com,Active
+EMP1124,Aditya Bhatia,male,20-Jan-79,MARKETING,Trainee,L1,Mumbai,20/07/2017,EMP1297,aditya.bhatia@acmecorp.com,Active
+EMP1127,Isha Chauhan,female,20 Oct 1985,ENGINEERING,Associate,L1,Madras,13 Dec 2021,EMP1430,isha.chauhan@acmecorp.com,Active
+EMP1419,Aditya Bhatia,male,25-06-1993,legal & compliance,Consultant,L3,Mumbai,08/05/2020,EMP1253,aditya.bhatia@acmecorp.com,Active
+EMP1326,Manish Bose,M,"Mar 05, 1979",Customer support,Associate,L1,noida,03/20/2021,EMP1081,manish.bose@acmecorp.com,Active
+EMP1289,Pari Reddy,F,1977-03-08, Marketing,Associate,L1,New Delhi,14-Sep-21,EMP1266,pari.reddy@acmecorp.com,Active
+EMP1114,Saanvi Sinha,F,02/03/1988, Marketing,Sr. Associate,L2,Hyd,08/03/2020,EMP1220,saanvi.sinha@acmecorp.com,Active
+EMP1019,Vivaan Singh,Male,21-10-1985,Operations,Sr. Specialist,L4,pune,26 Aug 2015,EMP1064,VIVAAN.SINGH@ACMECORP.COM,Active
+EMP1169,Kunal Iyer,male,1994-04-26,FIN,Sr. Associate,L2,delhi,18-May-23,EMP1232,kunal.iyer@acmecorp.com,Active
+EMP1561,Diya Mehta,f,16/03/2001,I.T.,Executive,L2,Bombay,11-10-2022,EMP1241,diya.mehta@acmecorp.com,Active
+EMP1553,Vikram Singh,M,08/19/1994,Finance,Sr. Specialist,L4,BLR,2018-02-27,EMP1415,vikram.singh@acmecorp.com,Active
+EMP1340,Kabir Kapoor,Male,15/11/1989,legal,Trainee,L1,Madras,04 Nov 2025,EMP1131,kabir.kapoor@acmecorp.com,Active
+EMP1143,Reyansh Sinha,m,08/15/1991,I.T.,Specialist,L3,gurugram,28-Sep-22,EMP1136,reyansh.sinha@acmecorp.com,Active
+EMP1524,Suresh Mishra,male,"Oct 20, 1997",sales,Specialist,L3,delhi,2025-05-14,EMP1045,suresh.mishra@acmecorp.com,Active
+EMP1074,Priya Mehta,female,03 Sep 1978,cust support,Analyst,L1,Mumbai,"May 12, 2024",EMP1166,priya.mehta@acmecorp.com,Active
+EMP1435,  Amit Kumar  ,Male,1989-05-01,Operation,Team Lead,L3,Noida,"Jan 06, 2026",EMP1455,amit.kumar@acmecorp.com,Active
+EMP1515,Divya Malhotra,female,28/04/1980,Legal,Sr. Analyst,L2,New Delhi,18-Jul-18,EMP1233,divya.malhotra@acmecorp.com,Active
+EMP1586,Rajesh Bose,m,01/26/2002,Mktg,Trainee,L1,Hyderabad,02/11/2025,EMP1367,rajesh.bose@acmecorp.com,Active
+EMP1434,Mohit Chauhan,M,"May 14, 2000",Sales Dept,Analyst,L1,PUN,"Mar 04, 2022",EMP1524,MOHIT.CHAUHAN@ACMECORP.COM,Active
+EMP1525,Harsh Chauhan,Male,09-12-2001,engineering,Team Lead,L3,BLR,06/05/2019,EMP1225,harsh.chauhan@acmecorp.com,Active
+EMP1536,Aarav Mishra,Male,06-06-2003,FIN,Analyst,L1,PUN,22-03-2025,EMP1594,aarav.mishra@acmecorp.com,Active
+EMP1375,  Arjun Kumar  ,male,13-May-75,LEGAL & COMPLIANCE,Trainee,L1,delhi,08-Feb-15,EMP1252,arjun.kumar@acmecorp.com,Active
+EMP1567,ADITYA DAS,M,"Sep 01, 1981",finance,Executive,L2,Delhi,2022-05-02,EMP1231,aditya.das@acmecorp.com,Active
+EMP1189,Sneha Rao,f,28 Feb 1985,ENGINEERING,Principal,L5,Delhi,02/25/2017,EMP1228,sneha.rao@acmecorp.com,Active
+EMP1346,Siddharth Saxena,m,08/03/1982,Engg,Sr. Manager,L5,hyderabad,10-Mar-21,EMP1538,siddharth.saxena@acmecorp.com,Active
+EMP1447,AMIT MENON,Male,1991-08-23,FIN,Trainee,L1,Chennai,27-Jan-17,EMP1190,AMIT.MENON@ACMECORP.COM,Active
+EMP1164,Kavya Joshi,Female,07/20/1989,I.T.,Sr. Analyst,L2,Mumbai,"Feb 03, 2023",EMP1287,kavya.joshi@acmecorp.com,Active
+EMP1555,Riya Kapoor,Female,02 Jul 1975,engineering,Trainee,L1,noida,26-09-2025,EMP1189,riya.kapoor@acmecorp.com,Active
+EMP1592,Rohan Joshi,M,"May 27, 1991",LEGAL,Trainee,L1,chennai,01/05/2021,EMP1491,rohan.joshi@acmecorp.com,Active
+EMP1418,Siddharth Joshi,male,03/01/1995,engineering,Sr. Associate,L2,Bombay,20-02-2018,EMP1195,siddharth.joshi@acmecorp.com,Active
+EMP1474,  Navya Kapoor  ,Female,22-Sep-81,OPS,Sr. Specialist,L4,Bombay,02/10/2017,EMP1488,NAVYA.KAPOOR@ACMECORP.COM,Active
+EMP1266,Vihaan Pillai,N/A,08/11/1982,Mktg,Team Lead,L3,Gurugram,"Mar 29, 2025",EMP1108,vihaan.pillai@acmecorp.com,Active
+EMP1594,Manish Chopra,Male,12-03-1981,finance,AVP,L6,Chennai,02/04/2023,,manish.chopra@acmecorp.com,Active
+EMP1357,  YASH SINHA  ,M,22/11/1984,it,Sr. Associate,L2,gurugram,04/12/2023,EMP1451,YASH.SINHA@ACMECORP.COM,Active
+EMP1113,Ankit Saxena,m,1993-04-20,HR,Specialist,L3,gurugram,03/12/2021,EMP1548,ankit.saxena@acmecorp.com,Active
+EMP1138,Anika Das,female,03/02/1992,MKTG,Executive,L2,Mumbai,"Jul 22, 2021",EMP1009,anika.das@acmecorp.com,Active
+EMP1401,Divya Shah,F,1975-04-15,Law,Director,L6,pune,09/08/2016,,divya.shah@acmecorp.com,Active
+EMP1119,Harsh Nair,Male,20/03/1996,legal,Sr. Analyst,L2,Gurgaon,27 Jul 2018,EMP1077,harsh.nair@acmecorp.com,Active
+EMP1122,Nikhil Kumar,M,30 Oct 1992,marketing,Sr. Analyst,L2,noida,2021-12-27,EMP1006,nikhil.kumar@acmecorp.com,Active
+EMP1175,Vikram Kapoor,m,"Dec 14, 2003", Marketing,Sr. Associate,L2,Noida,09/12/2018,EMP1080,vikram.kapoor@acmecorp.com,Active
+EMP1223,Krishna Kumar,m,03-May-89, Marketing,Executive,L2,Delhi,26-12-2015,EMP1009,krishna.kumar@acmecorp.com,Active
+EMP1183,Sai Bose,Male,1994-09-17,engineering,Trainee,L1,delhi,11 Feb 2026,EMP1355,sai.bose@acmecorp.com,Active
+EMP1244,Sneha Pandey,F,14-03-2000,Customer Support,Sr. Analyst,L2,gurugram,05/24/2021,EMP1442,sneha.pandey@acmecorp.com,Active
+EMP1352,Sandeep Gupta,M,19/03/1983,Engg,Sr. Associate,L2,Mumbai,24 Apr 2016,EMP1228,sandeep.gupta@acmecorp.com,Active
+EMP1404,Isha Chopra,Female,12/20/1976,Sales,Director,L6,Bombay,17 Jan 2016,,isha.chopra@acmecorp.com,Active
+EMP1322,Kavya Joshi,f,01/10/2002,Engg,Consultant,L3,chennai,18 Dec 2015,EMP1189,kavya.joshi@acmecorp.com,Active
+EMP1448,Sneha Yadav,female,23 Feb 1985,Information Technology,Analyst,L1,Delhi,"Dec 14, 2017",EMP1143,sneha.yadav@acmecorp.com,Active
+EMP1564,DIVYA MALHOTRA,Female,16-Dec-03,ops,Sr. Specialist,L4,Bengaluru,20-Dec-16,EMP1407,divya.malhotra@acmecorp.com,Active
+EMP1044,Rajesh Verma,  ,"Nov 16, 1976",Ops,Team Lead,L3,Chennai,"Jun 06, 2016",EMP1064,rajesh.verma@acmecorp.com,Active
+EMP1135,Dev Joshi,Male,1997-07-05,ENGINEERING,Trainee,L1,noida,2020-12-14,EMP1470,dev.joshi@acmecorp.com,Active
+EMP1429,Ishaan Mehta,m,17/08/1981,Engineering,Principal,L5,gurugram,2015-03-31,EMP1228,ishaan.mehta@acmecorp.com,Active
+EMP1281,Divya Chauhan,F,23-12-1975, Sales ,Consultant,L3,Mumbai,10 Feb 2023,EMP1404,divya.chauhan@acmecorp.com,Active
+EMP1243,Riya Das,f,12 Nov 1986,SALES,Sr. Specialist,L4,hyderabad,23-Nov-24,EMP1234,riya.das@acmecorp.com,Active
+EMP1105,Tara Mishra,Female,20 Oct 2000,Ops,Team Lead,L3,BLR,2017-07-26,EMP1474,tara.mishra@acmecorp.com,Active
+EMP1204,Tara Sharma,female,03/11/1978,LAW,Executive,L2,Chennai,06-02-2017,EMP1253,tara.sharma@acmecorp.com,Active
+EMP1369,Arjun Saxena,m,17-01-1987,product,Sr. Analyst,L2,Pune,"Jul 19, 2020",EMP1277,arjun.saxena@acmecorp.com,Active
+EMP1194,Sneha Agarwal,,1992-02-17,legal,AVP,L6,mumbai,09/23/2023,,sneha.agarwal@acmecorp.com,Active
+EMP1163,Varun Patel,M,18/10/1998,mktg,Trainee,L1,gurugram,11 Jan 2016,EMP1187,varun.patel@acmecorp.com,Active
+EMP1085,  Kunal Malhotra  ,m,04-Mar-97,Legal & Compliance,Specialist,L3,Noida,04/28/2015,EMP1111,kunal.malhotra@acmecorp.com,Active
+EMP1570,Kabir Pandey,M,19-May-00,product,Associate,L1,Hyd,"May 08, 2021",EMP1319,kabir.pandey@acmecorp.com,Active
+EMP1173,Harsh Pillai,m,01-06-2001,OPS,Associate,L1,PUN,20/11/2019,EMP1405,harsh.pillai@acmecorp.com,Active
+EMP1519,Rahul Jain,Male,"Dec 12, 1984",Operation,Team Lead,L3,BLR,08/07/2023,EMP1178,rahul.jain@acmecorp.com,Active
+EMP1160,Reyansh Shah,m,04/01/1994,product,Sr. Analyst,L2,pune,2024-01-20,EMP1339,reyansh.shah@acmecorp.com,Active
+EMP1563,Saanvi Jain,F,"Nov 15, 1989",Support,Analyst,L1,Hyderabad,15/08/2022,EMP1403,saanvi.jain@acmecorp.com,Active
+EMP1213,Harsh Chopra,male,"Jan 16, 1994",Operation,Principal,L5,Bangalore,"Feb 26, 2023",,harsh.chopra@acmecorp.com,Active
+EMP1402,Vivaan Nair,m,10-01-1990,PRODUCT,Executive,L2,Gurgaon,"Aug 31, 2025",EMP1283,  ,Active
+EMP1285,KAVYA PATEL,Female,08/07/1990,Mktg,Consultant,L3,hyderabad,2022-04-30,EMP1399,kavya.patel@acmecorp.com,Active
+EMP1303,Priya Pillai,,"Dec 04, 1984",HR,Sr. Analyst,L2,Gurugram,23 Apr 2021,EMP1137,priya.pillai@acmecorp.com,Active
+EMP1600,Varun Pillai,m,08/08/1982,Product,Associate,L1,PUN,"Nov 24, 2021",EMP1262,varun.pillai@acmecorp.com,Active
+EMP1456,Suresh Saxena,male,16 May 2001,CUSTOMER SUPPORT,Associate,L1,Hyderabad,09/05/2021,EMP1081,suresh.saxena@acmecorp.com,Active
+EMP1008,Reyansh Patel,m,12/08/1990,FIN,Sr. Analyst,L2,Hyd,25/02/2019,EMP1304,reyansh.patel@acmecorp.com,Active
+EMP1042,Karan Joshi,Male,1986-10-01,FIN,Analyst,L1,Hyderabad,22-Feb-22,EMP1327,karan.joshi@acmecorp.com,Active
+EMP1237,Rahul Malhotra,M,"Apr 28, 1989",Human Resource,Sr. Associate,L2,Noida,29-Aug-24,EMP1356,rahul.malhotra@acmecorp.com,Active
+EMP1344,Divya Saxena,Female,"Aug 27, 1994",h.r.,Sr. Analyst,L2,Delhi,04-02-2016,EMP1256,divya.saxena@acmecorp.com,Active
+EMP1047,Isha Sharma,female,"Feb 17, 1986",engineering,Specialist,L3,chennai,30-Dec-23,EMP1464,ISHA.SHARMA@ACMECORP.COM,Active
+EMP1172,Isha Rao,F,23 Sep 2002,MARKETING,Sr. Analyst,L2,Hyderabad,27-Dec-23,EMP1399,isha.rao@acmecorp.com,Active
+EMP1356,Amit Kumar,male,21/01/1997,Human Resource,Sr. Specialist,L4,Madras,05-09-2022,EMP1276,AMIT.KUMAR@ACMECORP.COM,Active
+EMP1198,Pooja Pillai,F,1992-04-27,sales,Sr. Analyst,L2,noida,23-Aug-17,EMP1243,pooja.pillai@acmecorp.com,Active
+EMP1591,Suresh Sharma,M,02-Apr-91,Support,Consultant,L3,Noida,"Aug 02, 2019",EMP1174,suresh.sharma@acmecorp.com,Active
+EMP1348,Meera Sharma,f,  ,Legal & Compliance,Principal,L5,Chennai,12/05/2019,EMP1517,meera.sharma@acmecorp.com,Active
+EMP1231,  SURESH MENON  ,M,16 Sep 1999,Finance,Sr. Specialist,L4,PUN,14-02-2022,EMP1594,suresh.menon@acmecorp.com,Active
+EMP1041,Yash Mehta,male,04/12/1977,h.r.,Specialist,L3,Delhi,"Oct 25, 2017",EMP1356,yash.mehta@acmecorp.com,Active
+EMP1247,Sneha Pandey,F,1976-10-21,Engineering,Trainee,L1,chennai,08/10/2020,EMP1470,SNEHA.PANDEY@ACMECORP.COM,Active
+EMP1542,Isha Das,F,27-07-1984,Product Mgmt,Sr. Analyst,L2,Pune,"Nov 27, 2024",EMP1283,isha.das@acmecorp.com,Active
+EMP1096,Arjun Patel,M,10-Sep-81,Information Technology,Trainee,L1,Gurugram,"Sep 13, 2016",EMP1241,arjun.patel@acmecorp.com,Active
+EMP1548,  Varun Kapoor  ,m,14-Feb-99,Human Resources,Sr. Specialist,L4,BLR,22-04-2017,EMP1276,varun.kapoor@acmecorp.com,Active
+EMP1335,Sandeep Das,male,09/16/1995,Eng,Consultant,L3,Gurugram,08 Sep 2025,EMP1430,sandeep.das@acmecorp.com,Active
+EMP1245,Sneha Das,f,31 Aug 1999,finance,Trainee,L1,Delhi,28/07/2023,EMP1553,sneha.das@acmecorp.com,Active
+EMP1153,Ankit Kumar,M,N/A,MARKETING,Trainee,L1,noida,04/10/2019,EMP1285,ANKIT.KUMAR@ACMECORP.COM,Active
+EMP1016,Mohit Kapoor,Male,23/02/1975,Operation,Analyst,L1,hyderabad,02/02/2020,EMP1519,mohit.kapoor@acmecorp.com,Active
+EMP1319,Kavya Agarwal,F,"Jul 08, 1978",Product,Executive,L2,hyderabad,11/12/2023,EMP1534,kavya.agarwal@acmecorp.com,Active
+EMP1378,Nikhil Agarwal,Male,05/12/1982,Engineering,Trainee,L1,Gurugram,"Nov 04, 2021",EMP1238,nikhil.agarwal@acmecorp.com,Active
+EMP1178,Karan Bhatia,m,01/23/1978,OPERATIONS,Sr. Specialist,L4,hyderabad,07-12-2019,EMP1213,karan.bhatia@acmecorp.com,Active
+EMP1355,RIYA KUMAR,F,08 Feb 1991,engineering,Sr. Analyst,L2,Gurugram,15-Sep-24,EMP1269,riya.kumar@acmecorp.com,Active
+EMP1040,Varun Singh,Male,22 Aug 1987,ENGINEERING,Associate,L1,Hyderabad,20-Jan-18,EMP1047,varun.singh@acmecorp.com,Active
+EMP1345,Harsh Malhotra,M,22-May-90,Operations,Associate,L1,Bangalore,03 Apr 2015,EMP1363,harsh.malhotra@acmecorp.com,Active
+EMP1033,Vikram Pillai,m,03/05/1983,Prod,Trainee,L1,Bangalore,2024-07-19,EMP1003,VIKRAM.PILLAI@ACMECORP.COM,Active
+EMP1003,  Manish Reddy  ,M,"Apr 17, 1975",Product,Sr. Analyst,L2,Mumbai,01/29/2024,EMP1472,manish.reddy@acmecorp.com,Active
+EMP1387,Karan Das,Male,1978-07-18,Product,Specialist,L3,Bengaluru,23-06-2018,EMP1463,karan.das@acmecorp.com,Active
+EMP1424,Pooja Pandey,female,1985-10-26,LEGAL,Director,L6,BLR,"Oct 12, 2017",,pooja.pandey@acmecorp.com,Active
+EMP1261,Sai Shah,male,01/24/1984,it,Consultant,L3,Delhi,05/26/2017,EMP1573,sai.shah@acmecorp.com,Active
+EMP1037,Divya Mehta,female,1999-02-12,Marketing,Trainee,L1,Bangalore,28-10-2015,EMP1349,N/A,Active
+EMP1382,  Aadhya Bose  ,female,"Dec 26, 2003",LEGAL,Executive,L2,Madras,25-04-2018,EMP1032,aadhya.bose@acmecorp.com,Active
+EMP1470,Ishaan Kapoor,M,16-04-2002,Eng,Team Lead,L3,Pune,30-Oct-17,EMP1208,ishaan.kapoor@acmecorp.com,Active
+EMP1518,Sneha Sinha,f,20 Oct 2002,Sale,Sr. Specialist,L4,Noida,13-Apr-21,EMP1423,SNEHA.SINHA@ACMECORP.COM,Active
+EMP1572,Arjun Iyer,male,"Mar 16, 1991",OPS,Trainee,L1,PUN,"Oct 22, 2020",EMP1123,arjun.iyer@acmecorp.com,Active
+EMP1521,Ishaan Sinha,m,01-Jun-80,cust support,Trainee,L1,pune,07/02/2017,EMP1174,ishaan.sinha@acmecorp.com,Active
+EMP1547,VIKRAM GUPTA,M,1977-12-08,Marketing,Trainee,L1,gurugram,11-Jan-22,EMP1062,vikram.gupta@acmecorp.com,Active
+EMP1121,Reyansh Ghosh,male,19/06/1981,InfoTech,Analyst,L1,gurugram,"Feb 07, 2023",EMP1588,REYANSH.GHOSH@ACMECORP.COM,Active
+EMP1100,Pari Yadav,f,21-08-2001,Product,Associate,L1,chennai,2020-01-20,EMP1542,pari.yadav@acmecorp.com,Active
+EMP1208,Neha Sinha,F,03/06/1983,Engineering,Sr. Specialist,L4,New Delhi,"Jan 31, 2022",EMP1538,neha.sinha@acmecorp.com,Active
+EMP1408,Saanvi Gupta,female,1979-09-28,HR,Trainee,L1,Bengaluru,28/09/2016,EMP1301,saanvi.gupta@acmecorp.com,Active
+EMP1267,Ananya Pillai,f,26-Dec-87,Sales,AVP,L6,New Delhi,02/02/2017,,ananya.pillai@acmecorp.com,Active
+EMP1022,Aryan Jain,Male,03/20/1998,hr,Specialist,L3,Noida,30-Nov-19,EMP1548,NA,Active
+EMP1180,Divya Malhotra,female,"Jan 19, 1979",SALES,Analyst,L1,Bangalore,25 Mar 2022,EMP1444,divya.malhotra@acmecorp.com,Active
+EMP1059,Vikram Agarwal,M,07-Dec-83,LEGAL,Sr. Associate,L2,Mumbai,09/07/2017,EMP1473,vikram.agarwal@acmecorp.com,Active
+EMP1077,Varun Singh,m,19/07/1991,legal,Principal,L5,Mumbai,"Aug 08, 2023",EMP1401,varun.singh@acmecorp.com,Active
+EMP1517,SAI SAXENA,male,06/19/1995,Legal & Compliance,AVP,L6,Pune,05-May-22,,sai.saxena@acmecorp.com,Active
+EMP1578,Varun Nair,male,"Jun 23, 1996",Customer Support,Manager,L4,Delhi,28 Jul 2022,EMP1318,varun.nair@acmecorp.com,Active
+EMP1279,Diya Chauhan,F,19-Mar-84,PRODUCT MGMT,Analyst,L1,New Delhi,04/21/2016,EMP1283,diya.chauhan@acmecorp.com,Active
+EMP1366,Kunal Sinha,male,07/31/1993,Customer support,Executive,L2,mumbai,15/01/2022,EMP1403,kunal.sinha@acmecorp.com,Active
+EMP1215,  Riya Rao  ,f,1994-11-29,it,Specialist,L3,hyderabad,"Sep 26, 2022",EMP1439,riya.rao@acmecorp.com,Active
+EMP1080,Karan Nair,Male,2000-05-21, Marketing,Specialist,L3,BLR,"Dec 06, 2023",EMP1006,karan.nair@acmecorp.com,Active
+EMP1254,Deepak Jain,Male,17-Oct-81,MARKETING,Analyst,L1,noida,12-09-2019,EMP1495,deepak.jain@acmecorp.com,Active
+EMP1091,  Saanvi Singh  ,F,15/09/1984,H.R.,Executive,L2,Hyderabad,2017-02-23,EMP1088,saanvi.singh@acmecorp.com,Active
+EMP1268,Aarav Rao,m,08-Oct-03,legal & compliance,Specialist,L3,Mumbai,02/05/2020,EMP1582,aarav.rao@acmecorp.com,Active
+EMP1220,Nisha Pandey,Female,1989-02-06,marketing,Consultant,L3,Noida,19 Jun 2019,EMP1099,nisha.pandey@acmecorp.com,Active
+EMP1208,Neha Sinha,F,03/06/1983,Engineering,Sr. Specialist,L4,New Delhi,"Jan 31, 2022",EMP1538,neha.sinha@acmecorp.com,Active
+EMP1256,Ishaan Bose,Male,26-11-1991,H.R.,Consultant,L3,New Delhi,22/11/2020,EMP1299,ishaan.bose@acmecorp.com,Active
+EMP1358,Aditya Iyer,male,21/03/1997,HR,Sr. Associate,L2,Delhi,05/05/2021,EMP1299,aditya.iyer@acmecorp.com,Active
+EMP1343,Riya Joshi,Female,null, Marketing,Trainee,L1,hyderabad,27-Nov-18,EMP1482,riya.joshi@acmecorp.com,Active
+EMP1002,Sai Chauhan,male,01/09/1997,CS,Associate,L1,pune,10 Aug 2017,EMP1174,sai.chauhan@acmecorp.com,Active
+EMP1318,Kunal Sinha,male,10/14/1985,Customer Support,Principal,L5,Hyderabad,28-04-2021,EMP1046,kunal.sinha@acmecorp.com,Active
+EMP1503,Divya Verma,F,10 Jan 1989,MARKETING,Manager,L4,Bombay,15/01/2019,EMP1502,divya.verma@acmecorp.com,Active
+EMP1449,Deepak Verma,Male,03-06-1990,eng,Manager,L4,Bangalore,2022-06-29,EMP1372,deepak.verma@acmecorp.com,Active
+EMP1385,Rahul Pandey,male,04-Sep-84, Marketing,Associate,L1,Gurgaon,09/12/2017,EMP1207,rahul.pandey@acmecorp.com,Active
+EMP1293,Ananya Kapoor,Female,2003-11-10,SUPPORT,Team Lead,L3,Noida,07/23/2025,EMP1403,ananya.kapoor@acmecorp.com,Active
+EMP1123,Sai Ghosh,male,1996-11-20,Operations,Sr. Specialist,L4,Noida,01/11/2022,EMP1064,SAI.GHOSH@ACMECORP.COM,Active
+EMP1298,Navya Patel,f,10-05-2001,Legal & Compliance,Team Lead,L3,Pune,01/09/2024,EMP1083,navya.patel@acmecorp.com,Active
+EMP1130,Karan Joshi,m,"Sep 03, 1996",FIN,Sr. Analyst,L2,pune,25 Apr 2019,EMP1393,KARAN.JOSHI@ACMECORP.COM,Active
+EMP1265,Isha Kapoor,female,21-10-1987,it,Sr. Associate,L2,Mumbai,08-Aug-18,EMP1467,ISHA.KAPOOR@ACMECORP.COM,Active
+EMP1463,Dev Chopra,Male,"Dec 15, 1988",Product,Manager,L4,Hyd,26/09/2015,EMP1283,dev.chopra@acmecorp.com,Active
+EMP1054,Varun Pillai,M,21/06/1988,OPERATIONS,Consultant,L3,BLR,27/01/2023,EMP1455,varun.pillai@acmecorp.com,Active
+EMP1049,  Pooja Rao  ,F,"Sep 22, 1989",HR,Trainee,L1,PUN,"Jun 21, 2019",EMP1443,pooja.rao@acmecorp.com,Active
+EMP1528,Yash Mishra,M,"Jan 13, 1988",Product,Team Lead,L3,Pune,"Dec 31, 2021",EMP1499,yash.mishra@acmecorp.com,Active
+EMP1579,Aadhya Chauhan,F,07-Dec-76,ENGG,Specialist,L3,Gurugram,25/09/2017,EMP1464,aadhya.chauhan@acmecorp.com,Active
+EMP1466,Vikram Patel,M,2001-08-24,MARKETING,Team Lead,L3,noida,25-Jun-20,EMP1503,VIKRAM.PATEL@ACMECORP.COM,Active
+EMP1092,Rahul Iyer,Male,1983-09-16,LAW,AVP,L6,BLR,05/03/2024,,rahul.iyer@acmecorp.com,Active
+EMP1155,Tara Malhotra,f,07 Apr 1979,H.R.,Sr. Analyst,L2,Madras,2019-08-31,EMP1496,TARA.MALHOTRA@ACMECORP.COM,Active
+EMP1444,Pari Singh,female,12-Jun-77,SALES,Executive,L2,New Delhi,21-Sep-16,EMP1493,NA,Active
+EMP1422,  Amit Shah  ,Male,03/03/1976,legal,Sr. Analyst,L2,Mumbai,06-01-2017,EMP1342,NA,Active
+EMP1464,Vikram Patel,Male,02-Jan-84,ENGINEERING,Manager,L4,Hyderabad,28-02-2017,EMP1492,vikram.patel@acmecorp.com,Active
+EMP1372,DIYA JAIN,female,17-Apr-87,ENGINEERING,Principal,L5,Hyderabad,"Oct 21, 2024",EMP1228,diya.jain@acmecorp.com,Active
+EMP1108,Neha Mehta,F,03/23/1997,Marketing,Sr. Specialist,L4,chennai,12-10-2022,EMP1099,neha.mehta@acmecorp.com,Active
+EMP1283,Harsh Gupta,M,11/17/1987,Product,Director,L6,New Delhi,10-05-2015,,harsh.gupta@acmecorp.com,Active
+EMP1063,Vihaan Das,M,04-Nov-95,HR,Sr. Manager,L5,delhi,30 Jun 2016,EMP1060,vihaan.das@acmecorp.com,Active
+EMP1090,Pooja Joshi,Female,-,Prod,Executive,L2,Delhi,14-01-2018,EMP1421,pooja.joshi@acmecorp.com,Active
+EMP1412,Meera Bose,f,20-Feb-93,Sales,Specialist,L3,Hyd,08-May-15,EMP1566,meera.bose@acmecorp.com,Active
+EMP1306,  Kunal Sinha  ,M,"Oct 19, 1990",IT,AVP,L6,Delhi,2016-11-20,,kunal.sinha@acmecorp.com,Active
+EMP1269,Suresh Chopra,male,01/20/1980,engineering,Sr. Specialist,L4,Bombay,"Feb 28, 2017",EMP1228,suresh.chopra@acmecorp.com,Active
+EMP1559,Nikhil Das,male,09-Nov-83,Mktg,Associate,L1,Mumbai,2016-02-07,EMP1099,nikhil.das@acmecorp.com,Active
+EMP1389,Pari Verma,Female,2002-06-19,HR,Analyst,L1,Bangalore,2020-02-01,EMP1356,pari.verma@acmecorp.com,Active
+EMP1205,SNEHA GUPTA,F,02/02/1996,PRODUCT,Executive,L2,Gurugram,19/05/2019,EMP1370,SNEHA.GUPTA@ACMECORP.COM,Active
+EMP1432,Nikhil Mehta,m,06/02/2001,Engg,Consultant,L3,noida,07/03/2017,EMP1269,nikhil.mehta@acmecorp.com,Active
+EMP1399,Aditya Patel,male,16 Nov 1978, MARKETING,Sr. Specialist,L4,Mumbai,2018-09-02,EMP1006,aditya.patel@acmecorp.com,Active
+EMP1026,Diya Singh,Female,"Dec 13, 1995",marketing,Specialist,L3,chennai,11 Aug 2019,EMP1297,diya.singh@acmecorp.com,Active
+EMP1195,Suresh Joshi,male,06-Oct-03,ENGINEERING,Manager,L4,mumbai,"Aug 02, 2015",EMP1538,suresh.joshi@acmecorp.com,Active
+EMP1459,Ankit Agarwal,Male,1996-04-25,customer support,Analyst,L1,pune,"Jul 21, 2015",EMP1115,ankit.agarwal@acmecorp.com,Active
+EMP1228,DEEPAK GUPTA,Male,17-03-1998,engineering,Director,L6,New Delhi,2020-03-23,,deepak.gupta@acmecorp.com,Active
+EMP1292,  Varun Bose  ,Male,2001-07-16,HR,Sr. Analyst,L2,Gurgaon,03/30/2021,EMP1500,varun.bose@acmecorp.com,Active
+EMP1452,Yash Verma,Male,22-02-1995,Prod,Consultant,L3,Hyd,07/05/2016,EMP1463,yash.verma@acmecorp.com,Active
+EMP1064,Manish Bhatia,male,07/30/1999,operations,Principal,L5,chennai,25/04/2024,,manish.bhatia@acmecorp.com,Active
+EMP1476,Vivaan Kapoor,M,01/06/1992,Information Technology,AVP,L6,Madras,16/07/2019,,vivaan.kapoor@acmecorp.com,Active
+EMP1071,Tara Chopra,F,28-May-82,SALE,Executive,L2,chennai,14-Feb-23,EMP1132,tara.chopra@acmecorp.com,Active
+EMP1465,Vihaan Nair,male,07/11/1991,SALES,Sr. Analyst,L2,pune,"Jan 27, 2018",EMP1404,vihaan.nair@acmecorp.com,Active
+EMP1305,Neha Nair,Female,1990-02-21,CS,Team Lead,L3,New Delhi,05/03/2021,EMP1578,neha.nair@acmecorp.com,Active
+EMP1554,Meera Sinha,female,16-Jul-92,Sales,Executive,L2,Pune,12/07/2016,EMP1566,meera.sinha@acmecorp.com,Active
+EMP1551,Isha Patel,F,"Jun 21, 1992",IT,Specialist,L3,noida,11 Mar 2015,EMP1136,isha.patel@acmecorp.com,Active
+EMP1139,Sneha Singh,Female,14-05-2002,Human Resources,Executive,L2,Noida,06 Apr 2025,EMP1312,  ,Active
+EMP1218,Ankit Agarwal,m,2003-12-10,IT,Associate,L1,pune,24-09-2023,EMP1095,ankit.agarwal@acmecorp.com,Active
+EMP1084,Priya Ghosh,female,22/03/1995,human resources,Manager,L4,Bombay,20/11/2024,EMP1060,priya.ghosh@acmecorp.com,Active
+EMP1156,Tara Mehta,female,03-Feb-79, Finance ,Sr. Associate,L2,New Delhi,02 Oct 2015,EMP1015,tara.mehta@acmecorp.com,Active
+EMP1498,Aryan Bhatia,male,26/04/2002,MARKETING,Associate,L1,Delhi,24/03/2017,EMP1482,aryan.bhatia@acmecorp.com,Active
+EMP1497,Varun Bose,male,15 Sep 1979,fin,Consultant,L3,Hyderabad,12 Sep 2019,EMP1415,varun.bose@acmecorp.com,Active
+EMP1118,Rajesh Chopra,male,08-06-1989,operations,Executive,L2,Madras,09-02-2020,EMP1064,rajesh.chopra@acmecorp.com,Active
+EMP1536,Aarav Mishra,male,06 Jun 2003,Finance,Analyst,L1,PUN,22 Mar 2025,EMP1594,AARAV.MISHRA@ACMECORP.COM,Active
+EMP1438,Aryan Joshi,male,30/06/1999,ENGINEERING,Principal,L5,Chennai,09-Dec-18,EMP1538,aryan.joshi@acmecorp.com,Active
+EMP1036,Varun Jain,M,15/12/2003,Operation,Analyst,L1,Hyd,14-Jul-22,EMP1455,varun.jain@acmecorp.com,Active
+EMP1179,Nisha Kapoor,Female,30-Apr-78, Finance ,Manager,L4,noida,09-09-2020,EMP1446,nisha.kapoor@acmecorp.com,Active
+EMP1277,Isha Jain,F,"Sep 22, 2001",product,Sr. Manager,L5,PUN,18-Aug-22,EMP1283,isha.jain@acmecorp.com,Active
+EMP1066,Karan Nair,m,10-03-1987,Fin,Executive,L2,Bombay,08/18/2017,EMP1446,karan.nair@acmecorp.com,Active
+EMP1021,Kabir Iyer,male,1999-03-11,Product,Sr. Specialist,L4,PUN,01-Jun-25,EMP1499,kabir.iyer@acmecorp.com,Active
+EMP1274,  Anika Kapoor  ,f,05 Oct 1988,Ops,Team Lead,L3,BLR,21 Mar 2020,EMP1455,anika.kapoor@acmecorp.com,Active
+EMP1014,Rohan Kapoor,m,13 Feb 1992,engineering,Sr. Specialist,L4,Bangalore,26-04-2019,EMP1346,rohan.kapoor@acmecorp.com,Active
+EMP1450,Rajesh Joshi,M,10-Jun-98,Legal,Associate,L1,chennai,03/06/2024,EMP1233,rajesh.joshi@acmecorp.com,Active
+EMP1093,Saanvi Shah,F,"Jan 15, 1977",ENGINEERING,Executive,L2,hyderabad,01/28/2018,EMP1579,SAANVI.SHAH@ACMECORP.COM,Active
+EMP1158,Manish Mehta,m,22-Apr-77,MARKETING,Executive,L2,chennai,25 Sep 2024,EMP1457,manish.mehta@acmecorp.com,Active
+EMP1581,Vihaan Yadav,male,"Sep 19, 1987",Fin,Principal,L5,Gurgaon,11/07/2024,EMP1446,vihaan.yadav@acmecorp.com,Active
+EMP1076,  Kunal Sharma  ,m,30-08-1980,H.R.,Associate,L1,Hyd,04-Sep-17,EMP1137,kunal.sharma@acmecorp.com,Active
+EMP1560,Neha Shah,Female,10/16/2002,engineering,Team Lead,L3,Bangalore,03/13/2018,EMP1438,neha.shah@acmecorp.com,Active
+EMP1079,Myra Chauhan,female,23/07/2001,Customer support,Executive,L2,pune,08/11/2015,EMP1260,MYRA.CHAUHAN@ACMECORP.COM,Active
+EMP1296,Manish Joshi,male,09 Jun 1986,Support,Team Lead,L3,Madras,21/09/2017,EMP1311,manish.joshi@acmecorp.com,Active
+EMP1509,Mohit Shah,Male,23 Nov 1996,Law,Trainee,L1,Hyderabad,01-Jun-20,EMP1069,mohit.shah@acmecorp.com,Active
+EMP1324,Dev Patel,m,10/29/1988,Operations,Sr. Associate,L2,Gurugram,29-07-2025,EMP1213,dev.patel@acmecorp.com,Active
+EMP1426,Pari Chauhan,female,10/10/1990,Operations,Sr. Specialist,L4,gurugram,21-Nov-22,EMP1407,pari.chauhan@acmecorp.com,Active
+EMP1533,Vihaan Jain,m,21/04/1995,FINANCE,Trainee,L1,gurugram,"Jan 09, 2019",EMP1050,vihaan.jain@acmecorp.com,Active
+EMP1558,Gaurav Sinha,male,,FIN,Associate,L1,Gurugram,19 Jul 2024,EMP1130,gaurav.sinha@acmecorp.com,Active
+EMP1364,Deepak Iyer,male,18-06-1993,Product Mgmt,Director,L6,hyderabad,18/10/2025,,deepak.iyer@acmecorp.com,Active
+EMP1300,Diya Mishra,Female,10 Feb 2002,marketing,Specialist,L3,PUN,20-Oct-22,EMP1108,diya.mishra@acmecorp.com,Active
+EMP1573,  Rahul Pillai  ,male,22-May-98,information technology,Sr. Manager,L5,noida,"Feb 27, 2016",EMP1306,N/A,Active
+EMP1386,  Vihaan Saxena  ,m,"Jan 16, 1993",support,Executive,L2,Madras,01 Oct 2019,EMP1174,vihaan.saxena@acmecorp.com,Active
+EMP1588,Saanvi Saxena,F,04-11-2000,infotech,Sr. Specialist,L4,noida,09-Aug-21,EMP1571,saanvi.saxena@acmecorp.com,Active
+EMP1377,Aryan Saxena,male,1992-03-02,MARKETING,Analyst,L1,Bombay,07/15/2016,EMP1251,aryan.saxena@acmecorp.com,Active
+EMP1166,Nisha Agarwal,Female,09/01/1984,Customer Support,Sr. Analyst,L2,Chennai,23-Jan-18,EMP1089,nisha.agarwal@acmecorp.com,Active
+EMP1116,Kavya Reddy,female,1993-08-12,LEGAL,Sr. Associate,L2,Bengaluru,05-02-2018,EMP1473,kavya.reddy@acmecorp.com,Active
+EMP1005,Sai Patel,male,12-Dec-76,mktg,Sr. Analyst,L2,mumbai,19/01/2024,EMP1080,sai.patel@acmecorp.com,Active
+EMP1501,  Varun Gupta  ,m,1979-01-15, Marketing,Sr. Specialist,L4,hyderabad,24 Aug 2025,EMP1297,varun.gupta@acmecorp.com,Active
+EMP1460,Sneha Sharma,f,"Jan 19, 1997",operations,Sr. Specialist,L4,Bombay,22-Feb-18,EMP1407,SNEHA.SHARMA@ACMECORP.COM,Active
+EMP1320,Dev Shah,Male,"Feb 23, 2002",Sales,Associate,L1,BLR,27-Oct-18,EMP1475,dev.shah@acmecorp.com,Active
+EMP1004,Kabir Jain,m,"Feb 05, 1990",customer support,Sr. Associate,L2,Pune,"Sep 25, 2025",EMP1035,kabir.jain@acmecorp.com,Active
+EMP1493,Aadhya Mishra,female,"Sep 04, 1976",Sales,Team Lead,L3,BLR,2019-02-10,EMP1243,aadhya.mishra@acmecorp.com,Active
+EMP1566,Aryan Gupta,m,20 Jun 2001,sales,Manager,L4,Madras,08/17/2023,EMP1423,aryan.gupta@acmecorp.com,Active
+EMP1206,Karan Patel,M,01/11/1978,Ops,Associate,L1,Noida,"Nov 04, 2023",EMP1123,karan.patel@acmecorp.com,Active
+EMP1011,  Meera Iyer  ,female,05/24/1997,Mktg,Trainee,L1,noida,20-05-2017,EMP1482,meera.iyer@acmecorp.com,Active
+EMP1222,  Anika Pandey  ,female,"Jan 12, 1997",FIN,Team Lead,L3,Bombay,2022-10-13,EMP1179,anika.pandey@acmecorp.com,Active
+EMP1373,Nikhil Shah,m,10/11/1992,fin,Trainee,L1,Hyderabad,01/08/2015,EMP1112,nikhil.shah@acmecorp.com,Active
+EMP1233,  Kabir Agarwal  ,m,13/04/2000,LEGAL,Consultant,L3,Noida,06/13/2024,EMP1111,kabir.agarwal@acmecorp.com,Active
+EMP1174,SURESH GUPTA,Male,"Jul 17, 1982",CS,Sr. Specialist,L4,Pune,26/09/2018,EMP1318,suresh.gupta@acmecorp.com,Active
+EMP1360,Rajesh Reddy,m,12/06/1976,customer support,Trainee,L1,Pune,"May 04, 2018",EMP1526,rajesh.reddy@acmecorp.com,Active
+EMP1541,Pooja Gupta,F,29 Aug 1997,Operations,Sr. Associate,L2,Bangalore,"Oct 26, 2023",EMP1082,pooja.gupta@acmecorp.com,Active
+EMP1094,Manish Rao,M,07/20/1975,Engineering,Specialist,L3,Bengaluru,"Oct 14, 2024",EMP1284,manish.rao@acmecorp.com,Active
+EMP1568,Meera Nair,Female,24/06/1997,LEGAL & COMPLIANCE,Specialist,L3,Hyd,18-Mar-20,EMP1069,meera.nair@acmecorp.com,Active
+EMP1170,Ishaan Patel,M,23 Oct 1992,PRODUCT,Consultant,L3,Noida,"Oct 23, 2015",EMP1283,ishaan.patel@acmecorp.com,Active
+EMP1534,Gaurav Ghosh,M,11/26/1987,product,Sr. Specialist,L4,PUN,09/23/2020,EMP1499,gaurav.ghosh@acmecorp.com,Active
+EMP1430,Yash Pillai,m,1992-09-29,Engineering,Sr. Specialist,L4,BLR,11-Mar-19,EMP1228,yash.pillai@acmecorp.com,Active
+EMP1232,Ishaan Kapoor,Male,17 Jan 2001,finance,Team Lead,L3,hyderabad,21 Aug 2021,EMP1334,ishaan.kapoor@acmecorp.com,Active
+EMP1239,Navya Malhotra,female,25-03-1992,HR,Associate,L1,mumbai,08/08/2025,EMP1276,navya.malhotra@acmecorp.com,Active
+EMP1446,  Aadhya Yadav  ,F,10/30/1992,finance,AVP,L6,Bengaluru,06/17/2018,,aadhya.yadav@acmecorp.com,Active
+EMP1409,Nisha Malhotra,female,24-04-1984,OPS,Executive,L2,noida,26/10/2025,EMP1274,nisha.malhotra@acmecorp.com,Active
+EMP1437,Pari Jain,Female,1992-04-24,Mktg,Sr. Associate,L2,gurugram,2015-07-17,EMP1157,pari.jain@acmecorp.com,Active
+EMP1098,Nisha Pillai,Female,04 Jul 2000,I.T.,Trainee,L1,Chennai,04-Jun-18,EMP1270,nisha.pillai@acmecorp.com,Active
+EMP1333,Meera Mehta,female,31 Oct 2000,finance,Consultant,L3,Delhi,07 Nov 2025,EMP1553,meera.mehta@acmecorp.com,Active
+EMP1549,Harsh Menon,Male,07-08-1995,Customer Support,Team Lead,L3,hyderabad,08-04-2015,EMP1403,harsh.menon@acmecorp.com,Active
+EMP1394,Sneha Verma,female,06/11/1986,it,Manager,L4,noida,06-Oct-16,EMP1573,sneha.verma@acmecorp.com,Active
+EMP1590,Isha Iyer,f,"Jun 10, 1998",Human Resources,Trainee,L1,Gurugram,06/25/2021,EMP1312,isha.iyer@acmecorp.com,Active
+EMP1045,Sneha Menon,Female,12/08/1979,SALES,Sr. Manager,L5,Pune,24/06/2022,EMP1404,SNEHA.MENON@ACMECORP.COM,Active
+EMP1595,  Dev Nair  ,m,10/20/1997,I.T.,Manager,L4,BLR,28 May 2017,EMP1171,dev.nair@acmecorp.com,Active
+EMP1082,Reyansh Joshi,Male,"Nov 25, 1982",OPERATIONS,Specialist,L3,hyderabad,19 Nov 2019,EMP1562,reyansh.joshi@acmecorp.com,Active
+EMP1273,Aarav Iyer,m,2001-02-16,customer support,Analyst,L1,noida,05/21/2018,EMP1507,AARAV.IYER@ACMECORP.COM,Active
+EMP1058,Siddharth Reddy,male,21/10/1978,Product Mgmt,Executive,L2,Hyderabad,2022-05-22,EMP1278,siddharth.reddy@acmecorp.com,Active
+EMP1415,  Sandeep Chauhan  ,Male,1983-11-14,Fin,Sr. Manager,L5,Gurgaon,22-09-2015,EMP1446,sandeep.chauhan@acmecorp.com,Active
+EMP1048,Kabir Saxena,male,"Dec 14, 1983", Marketing,Sr. Associate,L2,delhi,30-06-2017,EMP1503,kabir.saxena@acmecorp.com,Active
+EMP1368,Amit Mehta,Male,26-07-1995,LEGAL,Trainee,L1,BLR,13-03-2023,EMP1427,amit.mehta@acmecorp.com,Active
+EMP1472,Divya Rao,female,12/11/1997,Prod,Sr. Specialist,L4,Bengaluru,31-Jan-15,EMP1283,DIVYA.RAO@ACMECORP.COM,Active
+EMP1407,RIYA IYER,F,23-04-1995,Ops,Principal,L5,Noida,26 Jul 2018,,riya.iyer@acmecorp.com,Active
+EMP1325,Sneha Pandey,female,18-02-1995,FINANCE,Associate,L1,hyderabad,11/01/2019,EMP1565,sneha.pandey@acmecorp.com,Active
+EMP1390,Myra Agarwal,F,"Jul 05, 1975",engineering,Trainee,L1,hyderabad,2022-11-13,EMP1429,myra.agarwal@acmecorp.com,Active
+EMP1295,Pari Ghosh,F,10/09/1995,Human Resource,Executive,L2,Hyd,"Jan 14, 2024",EMP1299,pari.ghosh@acmecorp.com,Active
+EMP1145,Vihaan Patel,male,"Jul 07, 1984",Fin,Associate,L1,delhi,01/11/2016,EMP1336,vihaan.patel@acmecorp.com,Active
+EMP1252,Nikhil Saxena,Male,"Jul 20, 1996",Law,Consultant,L3,Gurugram,2021-07-18,EMP1194,nikhil.saxena@acmecorp.com,Active
+EMP1445,Aarav Joshi,male,09-05-1979,Mktg,Trainee,L1,New Delhi,03/28/2017,EMP1006,aarav.joshi@acmecorp.com,Active
+EMP1421,Pari Kapoor,F,05/06/1999,product,Sr. Specialist,L4,Noida,18 May 2020,EMP1277,pari.kapoor@acmecorp.com,Active
+EMP1259,Priya Chopra,Female,19/06/1980,Operation,Consultant,L3,Mumbai,24/03/2018,EMP1564,priya.chopra@acmecorp.com,Active
+EMP1017,Vikram Pandey,M,30-08-2003,Engg,Sr. Associate,L2,mumbai,09 Jun 2024,EMP1014,vikram.pandey@acmecorp.com,Active
+EMP1224,Pooja Jain,female,24 Jan 1982,MARKETING,Sr. Analyst,L2,mumbai,07/19/2024,EMP1099,pooja.jain@acmecorp.com,Active
+EMP1290,Dev Verma,M,13-Jul-77,CS,Executive,L2,Pune,06/17/2023,EMP1549,dev.verma@acmecorp.com,Active
+EMP1009,Varun Iyer,M,26/09/1995,Mktg,Team Lead,L3,pune,31 Oct 2016,EMP1501,varun.iyer@acmecorp.com,Active
+EMP1491,Aryan Bose,male,27 Dec 1996,Law,Sr. Analyst,L2,hyderabad,04 Nov 2018,EMP1427,aryan.bose@acmecorp.com,Active
+EMP1263,Pari Verma,female,1993-07-16,product,Associate,L1,gurugram,15 Feb 2016,EMP1277,pari.verma@acmecorp.com,Active
+EMP1574,Navya Sinha,female,24 Dec 1991,fin,Consultant,L3,Hyderabad,23-03-2019,EMP1594,NAVYA.SINHA@ACMECORP.COM,Active
+EMP1582,Aadhya Malhotra,F,05 Jun 1993,legal & compliance,AVP,L6,hyderabad,2017-06-17,,aadhya.malhotra@acmecorp.com,Active
+EMP1025,Navya Agarwal,female,20/03/1996,I.T.,Associate,L1,Delhi,22-09-2017,EMP1270,navya.agarwal@acmecorp.com,Active
+EMP1457,Reyansh Chauhan,Male,07-Mar-92,MARKETING,Sr. Specialist,L4,Chennai,17-Dec-17,EMP1006,reyansh.chauhan@acmecorp.com,Active
+EMP1069,Kavya Menon,F,"Apr 07, 1975",Legal & Compliance,Sr. Manager,L5,chennai,07-May-20,EMP1092,kavya.menon@acmecorp.com,Active
+EMP1278,Suresh Malhotra,M,1999-07-26,product,Team Lead,L3,BLR,10 Sep 2015,EMP1275,suresh.malhotra@acmecorp.com,Active
+EMP1211,Nikhil Reddy,m,01-Aug-80,Fin,Sr. Associate,L2,Noida,24-01-2018,EMP1334,nikhil.reddy@acmecorp.com,Active
+EMP1329,Kabir Joshi,M,16-04-1986, Finance ,Sr. Analyst,L2,BLR,2019-01-19,EMP1350,kabir.joshi@acmecorp.com,Active
+EMP1062,Mohit Menon,M,27 Mar 1998,MARKETING,Manager,L4,Hyderabad,01/07/2024,EMP1502,MOHIT.MENON@ACMECORP.COM,Active
+EMP1410,Myra Malhotra,F,1988-08-24,Fin,Manager,L4,Hyderabad,2024-01-21,EMP1162,myra.malhotra@acmecorp.com,Active
+EMP1411,Yash Jain,M,"Feb 18, 1986",LAW,Analyst,L1,Hyd,09-01-2016,EMP1131,yash.jain@acmecorp.com,Active
+EMP1398,Arjun Chauhan,M,04 Jan 1985,Operation,Trainee,L1,Gurgaon,04-Jan-17,EMP1259,arjun.chauhan@acmecorp.com,Active
+EMP1310,AARAV DAS,M,11-Nov-87,PROD,Sr. Associate,L2,Bombay,01/03/2021,EMP1170,aarav.das@acmecorp.com,Active
+EMP1131,  Pari Patel  ,female,02/10/1992,legal,Sr. Analyst,L2,Mumbai,31-Mar-15,EMP1092,pari.patel@acmecorp.com,Active
+EMP1133,Pooja Nair,female,1979-05-11,HR,Consultant,L3,hyderabad,17/01/2022,EMP1291,pooja.nair@acmecorp.com,Active
+EMP1102,Karan Chauhan,male,1981-09-07,H.R.,Executive,L2,PUN,2022-04-06,EMP1301,karan.chauhan@acmecorp.com,Active
+EMP1347,Manish Joshi,m,24/09/2003,INFORMATION TECHNOLOGY,Analyst,L1,Hyderabad,02/02/2017,EMP1467,manish.joshi@acmecorp.com,Active
+EMP1102,Karan Chauhan,male,1981-09-07,H.R.,Executive,L2,PUN,2022-04-06,EMP1301,karan.chauhan@acmecorp.com,Active
+EMP1171,Tara Sharma,female,21 Feb 1993,it,Principal,L5,Chennai,"Jun 06, 2021",EMP1306,tara.sharma@acmecorp.com,Active
+EMP1186,Neha Gupta,female,1992-07-31,LAW,Specialist,L3,Mumbai,07 Nov 2025,EMP1083,neha.gupta@acmecorp.com,Active
+EMP1236,Pari Saxena,F,1994-09-20,Customer support,Associate,L1,Gurugram,09-Oct-16,EMP1403,pari.saxena@acmecorp.com,Active
+EMP1117,Vikram Iyer,m,31 Aug 1981,Sales Dept,Analyst,L1,delhi,"Sep 14, 2024",EMP1198,vikram.iyer@acmecorp.com,Active
+EMP1240,  Pari Ghosh  ,f,23/02/1982,Eng,Sr. Specialist,L4,PUN,07/23/2023,EMP1038,pari.ghosh@acmecorp.com,Active
+EMP1489,ARYAN NAIR,male,"Aug 10, 1979",HR,Specialist,L3,mumbai,2016-06-12,EMP1299,aryan.nair@acmecorp.com,Active
+EMP1095,Rahul Chopra,M,06/06/1996,InfoTech,Sr. Associate,L2,Mumbai,21/07/2025,EMP1287,rahul.chopra@acmecorp.com,Active
+EMP1110,Mohit Patel,male,07/06/1977,product,Manager,L4,delhi,20/08/2019,EMP1277,mohit.patel@acmecorp.com,Active
+EMP1383,Pari Chopra,Female,17-Jul-75,CS,Analyst,L1,Bengaluru,12/03/2020,EMP1384,pari.chopra@acmecorp.com,Active
+EMP1229,Ishaan Menon,m,22-07-1997,Prod,Team Lead,L3,Hyd,08/11/2019,EMP1110,ISHAAN.MENON@ACMECORP.COM,Active
+EMP1480,Saanvi Shah,f,11-Nov-89,hr,Specialist,L3,Chennai,11/03/2023,EMP1137,saanvi.shah@acmecorp.com,Active
+EMP1185,Ankit Verma,M,1986-04-21,OPS,Associate,L1,chennai,03/09/2018,EMP1474,ankit.verma@acmecorp.com,Active
+EMP1535,  Varun Verma  ,m,08-Oct-99,Support,Executive,L2,Noida,10/31/2025,EMP1578,varun.verma@acmecorp.com,Active
+EMP1567,ADITYA DAS,M,"Sep 01, 1981",finance,Executive,L2,Delhi,2022-05-02,EMP1231,aditya.das@acmecorp.com,Active
+EMP1365,NAVYA GHOSH,Female,"Jun 13, 1989",Engineering,Team Lead,L3,pune,22-08-2016,EMP1449,navya.ghosh@acmecorp.com,Active
+EMP1359,Vikram Singh,Male,1976-11-12,Legal,Trainee,L1,Noida,29 Jan 2021,EMP1515,vikram.singh@acmecorp.com,Active
+EMP1576,Pooja Chopra,f,06-Jun-82,I.T.,Sr. Manager,L5,Hyderabad,07-Dec-19,EMP1306,pooja.chopra@acmecorp.com,Active
+EMP1035,Gaurav Gupta,M,12-Sep-86,Customer Support,Consultant,L3,Noida,25/06/2025,EMP1104,gaurav.gupta@acmecorp.com,Active
+EMP1395,Reyansh Menon,M,28-10-1997,Legal,Team Lead,L3,pune,23/04/2023,EMP1517,reyansh.menon@acmecorp.com,Active
+EMP1396,Aditya Ghosh,Male,24 Sep 1981,Sales,Analyst,L1,noida,2019-04-18,EMP1404,ADITYA.GHOSH@ACMECORP.COM,Active
+EMP1506,  Neha Yadav  ,Female,"Apr 20, 1992", Marketing,Sr. Analyst,L2,Mumbai,16-May-24,EMP1080,neha.yadav@acmecorp.com,Active
+EMP1012,Nikhil Malhotra,male,"Mar 22, 2001",eng,Associate,L1,mumbai,2023-05-18,EMP1355,nikhil.malhotra@acmecorp.com,Active
+EMP1354,Ananya Chopra,Female,26 Jun 1982,Product,Consultant,L3,Hyderabad,22-03-2021,EMP1472,ananya.chopra@acmecorp.com,Active
+EMP1150,Krishna Mishra,M,08/07/1997, Marketing,Sr. Analyst,L2,Bengaluru,01/26/2020,EMP1062,krishna.mishra@acmecorp.com,Active
+EMP1272,Priya Gupta,NA,1989-07-07,SUPPORT,Team Lead,L3,hyderabad,05/09/2020,EMP1442,priya.gupta@acmecorp.com,Active
+EMP1585,Suresh Ghosh,m,06/05/1996,PRODUCT,Team Lead,L3,Bengaluru,27/12/2016,EMP1275,suresh.ghosh@acmecorp.com,Active
+EMP1134,Myra Saxena,F,1988-03-28,IT,Analyst,L1,Hyderabad,05-01-2016,EMP1250,myra.saxena@acmecorp.com,Active
+EMP1511,Saanvi Agarwal,Female,24/02/1986,operations,Executive,L2,Bengaluru,08 Nov 2019,EMP1213,saanvi.agarwal@acmecorp.com,Active
+EMP1391,AMIT SHAH,m,06-09-1991,Prod,Executive,L2,Bombay,2016-11-14,EMP1277,amit.shah@acmecorp.com,Active
+EMP1280,Sai Menon,male,01/09/1998,PROD,Sr. Associate,L2,New Delhi,2016-06-24,EMP1262,SAI.MENON@ACMECORP.COM,Active
+EMP1492,Kunal Reddy,M,23-Jan-85,ENGINEERING,Principal,L5,Gurugram,2017-07-24,EMP1228,kunal.reddy@acmecorp.com,Active
+EMP1565,SAI SINHA,Male,09-Feb-03,Finance,Manager,L4,PUN,12/14/2017,EMP1446,sai.sinha@acmecorp.com,Active
+EMP1126,Priya Saxena,F,14/12/1985, SALES ,Analyst,L1,chennai,"Aug 19, 2016",EMP1423,priya.saxena@acmecorp.com,Active
+EMP1562,Deepak Chauhan,Male,18/01/1989,operations,Sr. Specialist,L4,Hyderabad,20-Jan-15,EMP1407,deepak.chauhan@acmecorp.com,Active
+EMP1046,Mohit Das,M,16-04-1982,cust support,Director,L6,PUN,11/09/2024,,mohit.das@acmecorp.com,Active
+EMP1288,Pari Malhotra,female,21-Oct-93,operations,Associate,L1,BLR,12/05/2015,EMP1324,-,Active
+EMP1481,Anika Chauhan,f,null,FINANCE,Sr. Associate,L2,New Delhi,2015-08-08,EMP1581,ANIKA.CHAUHAN@ACMECORP.COM,Active
+EMP1294,Suresh Mehta,Male,"Feb 17, 1999",Support,Sr. Analyst,L2,chennai,23/01/2017,EMP1311,suresh.mehta@acmecorp.com,Active
+EMP1154,Riya Malhotra,female,25/09/1999,product,Team Lead,L3,BLR,07/25/2024,EMP1364,riya.malhotra@acmecorp.com,Active
+EMP1302,Myra Iyer,F,23 Jan 1996,Operation,Sr. Analyst,L2,delhi,08/02/2016,EMP1519,myra.iyer@acmecorp.com,Active
+EMP1431,REYANSH MEHTA,M,2003-09-04,finance,Sr. Associate,L2,chennai,2023-11-18,EMP1190,reyansh.mehta@acmecorp.com,Active
+EMP1078,Ankit Bhatia,M,"Dec 16, 2000",MKTG,Manager,L4,Bombay,18-Mar-16,EMP1297,ankit.bhatia@acmecorp.com,Active
+EMP1423,Ankit Nair,male,28-Feb-96,SALES,Principal,L5,Gurugram,26-Jan-24,EMP1404,ankit.nair@acmecorp.com,Active
+EMP1212,  Tara Menon  ,female,1983-05-19,Customer support,Specialist,L3,noida,02 Dec 2025,EMP1318,tara.menon@acmecorp.com,Active
+EMP1376,Krishna Ghosh,male,1992-03-08,Customer Support,Specialist,L3,Bengaluru,26 Jul 2017,EMP1260,krishna.ghosh@acmecorp.com,Active
+EMP1397,Aditya Das,M,N/A,cust support,Associate,L1,Chennai,04/09/2025,EMP1487,aditya.das@acmecorp.com,Active
+EMP1469,Siddharth Reddy,Male,26 May 1975,Fin,Consultant,L3,gurugram,11 Sep 2024,EMP1162,siddharth.reddy@acmecorp.com,Active
+EMP1038,  Vikram Iyer  ,m,10/14/1987,Engineering,Sr. Manager,L5,Pune,22 Feb 2019,EMP1228,-,Active
+EMP1384,Priya Kumar,F,01-10-1982,customer support,Sr. Specialist,L4,Noida,2021-02-15,EMP1104,null,Active
+EMP1069,Kavya Menon,F,"Apr 07, 1975",Legal & Compliance,Sr. Manager,L5,chennai,07-May-20,EMP1092,kavya.menon@acmecorp.com,Active
+EMP1242,Divya Nair,F,14-Mar-97,H.R.,Team Lead,L3,Gurgaon,26-Feb-18,EMP1063,DIVYA.NAIR@ACMECORP.COM,Active
+EMP1512,Pooja Agarwal,female,"Nov 11, 2003",CS,Trainee,L1,Gurgaon,17-02-2015,EMP1318,pooja.agarwal@acmecorp.com,Active
+EMP1146,Vihaan Saxena,M,11/11/1999,Operation,Associate,L1,Pune,09-10-2015,EMP1435,  ,Active
+EMP1225,Yash Pillai,M,"Jan 06, 1984",ENGINEERING,Manager,L4,Bengaluru,18/01/2026,EMP1372,YASH.PILLAI@ACMECORP.COM,Active
+EMP1190,Rohan Gupta,m,"Feb 08, 1990", Finance ,Manager,L4,Gurgaon,04-06-2022,EMP1015,rohan.gupta@acmecorp.com,Active
+EMP1530,Pooja Das,null,13-Dec-98,it,Consultant,L3,Chennai,24/07/2022,EMP1573,pooja.das@acmecorp.com,Active
+EMP1142,Varun Mishra,m,"Aug 11, 1993",Prod,Executive,L2,Hyderabad,"Dec 05, 2024",EMP1421,varun.mishra@acmecorp.com,Active
+EMP1537,Kunal Chauhan,male,18-02-1995,Product Mgmt,Team Lead,L3,PUN,19-Apr-18,EMP1463,kunal.chauhan@acmecorp.com,Active
+EMP1548,  Varun Kapoor  ,m,14-Feb-99,Human Resources,Sr. Specialist,L4,BLR,22-04-2017,EMP1276,varun.kapoor@acmecorp.com,Active
+EMP1029,Arjun Malhotra,m,09/03/1979,Product,Trainee,L1,gurugram,11/13/2025,EMP1369,ARJUN.MALHOTRA@ACMECORP.COM,Active
+EMP1052,Pooja Mishra,,11-Nov-00,ops,Executive,L2,Bangalore,"Apr 27, 2019",EMP1407,pooja.mishra@acmecorp.com,Active
+EMP1031,Kavya Iyer,f,07/09/1983,I.T.,Trainee,L1,delhi,26-Sep-16,EMP1357,kavya.iyer@acmecorp.com,Active
+EMP1193,Riya Pandey,f,15/01/1996,it,Associate,L1,mumbai,"Oct 30, 2025",EMP1261,riya.pandey@acmecorp.com,Active
+EMP1301,  Meera Pillai  ,Female,09-12-1998,Human Resource,Specialist,L3,Chennai,24/03/2020,EMP1137,meera.pillai@acmecorp.com,Active
+EMP1526,Vikram Menon,m,1992-11-05,Customer Support,Executive,L2,PUN,25/01/2018,EMP1578,  ,Active
+EMP1144,Nisha Malhotra,F,04-12-2003,Human Resources,Manager,L4,Noida,08 Feb 2021,EMP1276,nisha.malhotra@acmecorp.com,Active
+EMP1128,Sandeep Kumar,male,03-Jun-75,H.R.,Sr. Analyst,L2,Delhi,2017-11-11,EMP1379,sandeep.kumar@acmecorp.com,Active
+EMP1250,Vikram Das,male,09/30/1975,i.t.,Specialist,L3,delhi,02/24/2024,EMP1476,vikram.das@acmecorp.com,Active
+EMP1362,Pooja Ghosh,F,08-Apr-84,LEGAL,Team Lead,L3,hyderabad,"Oct 20, 2023",EMP1424,pooja.ghosh@acmecorp.com,Active
+EMP1353,Harsh Kumar,Male,"Mar 18, 1992",PRODUCT,Executive,L2,hyderabad,12/06/2021,EMP1499,harsh.kumar@acmecorp.com,Active
+EMP1600,Varun Pillai,M,"Aug 08, 1982",Product,Associate,L1,pune,"Nov 24, 2021",EMP1262,varun.pillai@acmecorp.com,Active
+EMP1338,Nisha Bhatia,Female,"Aug 25, 1976",infotech,Consultant,L3,Chennai,04/02/2021,EMP1241,nisha.bhatia@acmecorp.com,Active
+EMP1400,Divya Sharma,F,07-Dec-02,OPS,Trainee,L1,Bombay,04/18/2023,EMP1541,divya.sharma@acmecorp.com,Active
+EMP1024,  Arjun Jain  ,Male,01/23/1998,Sales,Associate,L1,Noida,2015-10-18,EMP1440,arjun.jain@acmecorp.com,Active
+EMP1241,Vikram Malhotra,M,21 Aug 1992,infotech,Sr. Specialist,L4,Gurugram,04 Jan 2016,EMP1573,vikram.malhotra@acmecorp.com,Active
+EMP1304,Rohan Sharma,M,"Nov 02, 1981",finance,Consultant,L3,Chennai,24-04-2018,EMP1553,rohan.sharma@acmecorp.com,Active
+EMP1370,Riya Mehta,Female,02-Jun-90,PROD,Consultant,L3,New Delhi,2023-11-03,EMP1364,riya.mehta@acmecorp.com,Active
+EMP1246,Gaurav Agarwal,M,18 Mar 1990,Legal,Associate,L1,Chennai,2019-03-09,EMP1181,gaurav.agarwal@acmecorp.com,Active
+EMP1371,Aditya Singh,Male,,INFORMATION TECHNOLOGY,Associate,L1,delhi,02/13/2020,EMP1476,aditya.singh@acmecorp.com,Active
+EMP1485,  Neha Kapoor  ,female,"Apr 09, 1987",Engg,Sr. Associate,L2,Gurgaon,"Jan 26, 2020",EMP1225,neha.kapoor@acmecorp.com,Active
+EMP1083,Nikhil Iyer,m,30/07/2001,LEGAL,Sr. Specialist,L4,delhi,20-Nov-19,EMP1348,nikhil.iyer@acmecorp.com,Active
+EMP1125,  Reyansh Pandey  ,m,04/19/1976,marketing,Executive,L2,mumbai,17/02/2025,EMP1220,reyansh.pandey@acmecorp.com,Active
+EMP1039,Nisha Sinha,F,1999-11-17,PRODUCT,Consultant,L3,Gurugram,2022-06-28,EMP1472,nisha.sinha@acmecorp.com,Active
+EMP1055,Myra Agarwal,f,1980-09-16,Customer Support,Executive,L2,mumbai,20-Mar-21,EMP1305,myra.agarwal@acmecorp.com,Active
+EMP1502,Vikram Gupta,Male,"Apr 12, 1988",Mktg,Sr. Manager,L5,Delhi,01/02/2026,EMP1251,vikram.gupta@acmecorp.com,Active
+EMP1439,Reyansh Sinha,Male,22-04-1978,it,Manager,L4,hyderabad,01/23/2020,EMP1306,reyansh.sinha@acmecorp.com,Active
+EMP1226,Ishaan Nair,m,1999-09-30,InfoTech,Trainee,L1,Noida,29 Mar 2020,EMP1476,ishaan.nair@acmecorp.com,Active
+EMP1593,Siddharth Patel,m,1991-08-10,Human Resource,Executive,L2,delhi,"Jan 02, 2017",EMP1356,SIDDHARTH.PATEL@ACMECORP.COM,Active
+EMP1577,ARJUN BOSE,m,"Jan 02, 2002",FIN,Associate,L1,Hyderabad,23/01/2019,EMP1415,arjun.bose@acmecorp.com,Active
+EMP1111,Suresh Shah,male,1986-12-24,Legal,Sr. Specialist,L4,Gurugram,04/13/2017,EMP1194,suresh.shah@acmecorp.com,Active
+EMP1409,Nisha Malhotra,female,24-04-1984,OPS,Executive,L2,noida,26/10/2025,EMP1274,nisha.malhotra@acmecorp.com,Active
+EMP1520,Neha Shah,female,05/13/1982, finance ,Sr. Analyst,L2,Bengaluru,07-Jul-15,EMP1179,neha.shah@acmecorp.com,Active
+EMP1379,Pooja Mishra,Female,11/05/1994,HR,Team Lead,L3,Madras,11/28/2021,EMP1084,pooja.mishra@acmecorp.com,Active
+EMP1287,  Vivaan Rao  ,Male,1992-01-06,InfoTech,Consultant,L3,chennai,18-Dec-20,EMP1573,vivaan.rao@acmecorp.com,Active
+EMP1286,Ananya Das,f,26-Feb-75,CUST SUPPORT,Executive,L2,Pune,12-May-24,EMP1384,ANANYA.DAS@ACMECORP.COM,Active
+EMP1167,Vikram Singh,male,"Nov 01, 1988",OPS,Sr. Analyst,L2,Delhi,28/11/2020,EMP1455,vikram.singh@acmecorp.com,Active
+EMP1196,SNEHA DAS,Female,06-10-1978,Marketing,Consultant,L3,Bengaluru,03/13/2018,EMP1502,sneha.das@acmecorp.com,Active
+EMP1405,Suresh Joshi,Male,15-Apr-79,operation,Executive,L2,BLR,06-07-2021,EMP1331,suresh.joshi@acmecorp.com,Active
+EMP1557,Myra Reddy,f,"Apr 03, 1983",Operation,Trainee,L1,Hyderabad,21/10/2016,EMP1540,MYRA.REDDY@ACMECORP.COM,Active
+EMP1165,Ankit Gupta,male,29-08-1978,SALES,Trainee,L1,Gurugram,23-Jul-22,EMP1308,ankit.gupta@acmecorp.com,Active
+EMP1013,Sandeep Patel,M,10-Feb-77,OPS,Associate,L1,New Delhi,08/01/2016,EMP1435,sandeep.patel@acmecorp.com,Active
+EMP1192,Aryan Malhotra,M,04-Dec-94,SALE,Executive,L2,PUN,"Nov 15, 2025",EMP1281,aryan.malhotra@acmecorp.com,Active
+EMP1531,Tara Saxena,f,19-May-77,Sales,Sr. Associate,L2,Madras,18-08-2016,EMP1267,tara.saxena@acmecorp.com,Active
+EMP1151,Gaurav Verma,male,  ,product,Executive,L2,Gurgaon,07/09/2015,EMP1499,gaurav.verma@acmecorp.com,Active
+EMP1132,Aarav Chauhan,M,28-04-1985,Sales,Principal,L5,Mumbai,"Sep 13, 2023",EMP1404,aarav.chauhan@acmecorp.com,Active
+EMP1367,  Nisha Gupta  ,F,"Jul 22, 1991",marketing,Executive,L2,Bombay,"Oct 16, 2022",EMP1436,nisha.gupta@acmecorp.com,Active
+EMP1339,Harsh Menon,Male,19-02-1986,product,Team Lead,L3,Bengaluru,16-Aug-23,EMP1472,harsh.menon@acmecorp.com,Active
+EMP1107,Ananya Chauhan,F,10-Aug-90,Customer support,Specialist,L3,Bengaluru,2020-04-09,EMP1174,ananya.chauhan@acmecorp.com,Active
+EMP1104,Harsh Rao,M,2001-10-29,cust support,Principal,L5,delhi,11/26/2015,EMP1046,harsh.rao@acmecorp.com,Active
+EMP1361,Anika Shah,F,16 May 2001,marketing,Sr. Associate,L2,pune,09 May 2017,EMP1598,anika.shah@acmecorp.com,Active
+EMP1420,Rahul Verma,M,10/30/2003,Marketing,Associate,L1,chennai,27/03/2017,EMP1461,rahul.verma@acmecorp.com,Active
+EMP1234,Vivaan Gupta,M,08/30/2000,SALES,Principal,L5,PUN,"Aug 08, 2023",EMP1404,vivaan.gupta@acmecorp.com,Active
+EMP1141,Aditya Rao,male,08 May 1995,IT,Associate,L1,Hyd,2019-05-11,EMP1476,aditya.rao@acmecorp.com,Active
+EMP1393,  Suresh Gupta  ,Male,02-06-1995,finance,Consultant,L3,BLR,25 Jul 2020,EMP1565,suresh.gupta@acmecorp.com,Active
+EMP1234,Vivaan Gupta,M,08/30/2000,SALES,Principal,L5,PUN,"Aug 08, 2023",EMP1404,vivaan.gupta@acmecorp.com,Active
+EMP1571,Dev Mishra,male,15/11/1996,Information Technology,Sr. Manager,L5,PUN,16-07-2023,EMP1306,dev.mishra@acmecorp.com,Active
+EMP1072,Ishaan Bhatia,m,10/31/2003,Product,Analyst,L1,Gurugram,10/12/2015,EMP1319,ishaan.bhatia@acmecorp.com,Active
+EMP1413,Manish Mishra,null,NA,Prod,Analyst,L1,Bangalore,"Jan 06, 2024",EMP1534,manish.mishra@acmecorp.com,Active
+EMP1331,Aarav Patel,Male,06 Jan 1990,Operation,Sr. Specialist,L4,Noida,09/12/2019,EMP1213,aarav.patel@acmecorp.com,Active
+EMP1182,Priya Bhatia,f,1990-05-28,INFORMATION TECHNOLOGY,Sr. Associate,L2,Delhi,"Feb 28, 2016",EMP1576,priya.bhatia@acmecorp.com,Active
+EMP1210,Priya Pillai,female,08/22/1976,Fin,Executive,L2,delhi,2017-11-03,EMP1553,priya.pillai@acmecorp.com,Active
+EMP1496,Harsh Kumar,m,1993-11-17,Human Resources,Consultant,L3,Gurugram,18-05-2018,EMP1063,harsh.kumar@acmecorp.com,Active
+EMP1057,Myra Rao,F,26-Oct-94,human resource,Executive,L2,noida,"Mar 19, 2020",EMP1522,myra.rao@acmecorp.com,Active
+EMP1414,Aarav Verma,Male,04/10/2003,hr,Analyst,L1,noida,12-Sep-22,EMP1292,aarav.verma@acmecorp.com,Active
+EMP1006,Divya Das,Female,25-02-1988,marketing,AVP,L6,BLR,11 Mar 2021,,divya.das@acmecorp.com,Active
+EMP1428,  Sai Verma  ,M,18 Nov 1989,HR,Team Lead,L3,New Delhi,03-01-2015,EMP1137,sai.verma@acmecorp.com,Active
+EMP1403,Kunal Agarwal,M,07-Oct-98,SUPPORT,Sr. Specialist,L4,Bangalore,04/20/2017,EMP1104,kunal.agarwal@acmecorp.com,Active
+EMP1436,Karan Menon,m,24/11/1986,MARKETING,Sr. Specialist,L4,New Delhi,16-Feb-15,EMP1297,karan.menon@acmecorp.com,Active
+EMP1316,Saanvi Reddy,Female,1987-07-30,LEGAL,Sr. Associate,L2,BLR,04-09-2022,EMP1348,saanvi.reddy@acmecorp.com,Active
+EMP1461,Harsh Agarwal,m,16-Nov-94, MARKETING,Director,L6,hyderabad,15-05-2018,,harsh.agarwal@acmecorp.com,Active
+EMP1323,  Pari Jain  ,female,08-06-2003,marketing,Associate,L1,Madras,25-Dec-22,EMP1078,pari.jain@acmecorp.com,Active
+EMP1363,Vihaan Chauhan,m,16/02/1988,Ops,Executive,L2,hyderabad,2018-08-18,EMP1331,vihaan.chauhan@acmecorp.com,Active
+EMP1342,Divya Pandey,F,08/27/1996,Legal,Team Lead,L3,noida,11-Apr-15,EMP1069,divya.pandey@acmecorp.com,Active
+EMP1314,Sai Patel,m,04-Jun-75,Customer Support,Sr. Analyst,L2,gurugram,21-02-2022,EMP1056,sai.patel@acmecorp.com,Active
+EMP1149,Sandeep Mehta,Male,19-11-1993,Sales,Associate,L1,Hyd,04/27/2023,EMP1524,sandeep.mehta@acmecorp.com,Active
+EMP1380,Sai Menon,Male,06 Apr 1994,MKTG,Associate,L1,chennai,10 Dec 2018,EMP1175,sai.menon@acmecorp.com,Active
+EMP1311,Vikram Sinha,M,28/04/1979,cust support,Manager,L4,Bangalore,18-Apr-25,EMP1442,vikram.sinha@acmecorp.com,Active
+EMP1546,Vikram Saxena,m,21-Aug-83,PRODUCT,Sr. Associate,L2,Mumbai,27-01-2025,EMP1370,vikram.saxena@acmecorp.com,Active
+EMP1270,Kabir Mishra,Male,14/02/1990,it,Consultant,L3,Hyderabad,"Feb 27, 2015",EMP1513,kabir.mishra@acmecorp.com,Active
+EMP1235,Gaurav Kapoor,male,"Jul 20, 1988",Sale,Executive,L2,mumbai,14/03/2022,EMP1404,gaurav.kapoor@acmecorp.com,Active
+EMP1276,  Gaurav Nair  ,m,"Mar 04, 2002",Human Resource,Principal,L5,Hyd,02/07/2020,EMP1060,gaurav.nair@acmecorp.com,Active
+EMP1427,Deepak Kumar,M,31/12/1996,LEGAL,Principal,L5,Mumbai,"Dec 20, 2016",EMP1424,deepak.kumar@acmecorp.com,Active
+EMP1486,Kunal Pandey,m,13 Dec 1978,ENG,Team Lead,L3,Delhi,2023-10-22,EMP1238,kunal.pandey@acmecorp.com,Active
+EMP1529,Siddharth Kumar,male,05 Mar 1980,Engineering,Executive,L2,Noida,19/12/2022,EMP1225,siddharth.kumar@acmecorp.com,Active
+EMP1334,Priya Patel,Female,17-Apr-00,Finance,Sr. Specialist,L4,Noida,11-Apr-16,EMP1415,priya.patel@acmecorp.com,Active
+EMP1540,ADITYA KUMAR,male,"Sep 08, 2000",operations,Consultant,L3,mumbai,02/07/2020,EMP1455,aditya.kumar@acmecorp.com,Active
+EMP1162,Ananya Iyer,Female,05 Jun 1981,FIN,Principal,L5,Gurgaon,2017-01-13,EMP1015,ananya.iyer@acmecorp.com,Active
+EMP1176,Pari Singh,f,19/05/1978,Eng,Associate,L1,Hyderabad,07/11/2023,EMP1430,pari.singh@acmecorp.com,Active
+EMP1406,Ishaan Kapoor,Male,11/11/1980,CUST SUPPORT,Trainee,L1,Gurgaon,17-Nov-19,EMP1403,ishaan.kapoor@acmecorp.com,Active
+EMP1197,Navya Malhotra,F,16-12-1984,PRODUCT,Analyst,L1,Bangalore,08/12/2025,EMP1319,NAVYA.MALHOTRA@ACMECORP.COM,Active
+EMP1161,MOHIT SINHA,m,1986-12-30,LEGAL,Consultant,L3,Gurugram,2021-10-30,EMP1424,mohit.sinha@acmecorp.com,Active
+EMP1332,Nikhil Bhatia,Male,03-Feb-89,Eng,Executive,L2,PUN,16-05-2020,EMP1346,nikhil.bhatia@acmecorp.com,Active
+EMP1159,Ankit Rao,Male,18/08/1996,operations,Trainee,L1,Pune,25-Sep-16,EMP1248,ankit.rao@acmecorp.com,Active
+EMP1216,Nisha Verma,f,28-07-1977,Operations,Specialist,L3,Mumbai,04 Mar 2022,EMP1426,NISHA.VERMA@ACMECORP.COM,Active
+EMP1373,Nikhil Shah,m,10/11/1992,fin,Trainee,L1,Hyderabad,01/08/2015,EMP1112,nikhil.shah@acmecorp.com,Active
+EMP1106,Kunal Agarwal,m,02-11-1994,Fin,Team Lead,L3,delhi,10/26/2020,EMP1190,kunal.agarwal@acmecorp.com,Active
+EMP1484,  Isha Chauhan  ,female,08/17/1978,IT,Trainee,L1,Hyderabad,2023-09-26,EMP1020,isha.chauhan@acmecorp.com,Active
+EMP1544,Varun Shah,M,"Oct 15, 1976",Information Technology,Trainee,L1,pune,02-10-2025,EMP1261,varun.shah@acmecorp.com,Active
+EMP1328,Siddharth Patel,M,"Jul 18, 1981",engineering,Analyst,L1,Bombay,12-07-2020,EMP1529,siddharth.patel@acmecorp.com,Active
+EMP1313,Sneha Patel,F,N/A,InfoTech,Consultant,L3,PUN,05/13/2018,EMP1171,sneha.patel@acmecorp.com,Active
+EMP1514,Pari Mehta,f,07/17/1985,Finance,Associate,L1,Chennai,"Jul 10, 2019",EMP1210,pari.mehta@acmecorp.com,Active
+EMP1315,Kabir Gupta,m,"Sep 10, 1998",Information Technology,Sr. Specialist,L4,BLR,"Jan 13, 2025",EMP1576,kabir.gupta@acmecorp.com,Active
+EMP1219,Sneha Patel,f,08/22/1991,Law,Associate,L1,Delhi,08/22/2025,EMP1348,sneha.patel@acmecorp.com,Active
+EMP1238,Pooja Patel,F,04-12-1995,ENGINEERING,Manager,L4,Noida,17-09-2017,EMP1372,pooja.patel@acmecorp.com,Active
+EMP1112,Ishaan Pillai,male,1976-04-17,Finance,Executive,L2,New Delhi,12-May-16,EMP1581,ishaan.pillai@acmecorp.com,Active
+EMP1199,Sneha Nair,f,20 Jul 1981,Sales Dept,Sr. Associate,L2,noida,16-Nov-23,EMP1221,sneha.nair@acmecorp.com,Active
+EMP1188,Harsh Sinha,M,26 Mar 1991,Prod,Trainee,L1,Madras,09/13/2020,EMP1142,harsh.sinha@acmecorp.com,Active
+EMP1552,Rajesh Sharma,Male,04/04/1978,LEGAL & COMPLIANCE,Trainee,L1,gurugram,10-Nov-22,EMP1077,RAJESH.SHARMA@ACMECORP.COM,Active
+EMP1351,Sandeep Singh,m,05-May-88,OPS,Sr. Analyst,L2,Hyd,02/16/2024,EMP1407,sandeep.singh@acmecorp.com,Active
+EMP1597,Sai Sinha,m,NA,ENGINEERING,Executive,L2,Madras,28 Dec 2015,EMP1238,sai.sinha@acmecorp.com,Active
+EMP1097,Myra Gupta,f,"Jun 10, 1998",Human Resources,Analyst,L1,pune,13-Sep-23,EMP1443,MYRA.GUPTA@ACMECORP.COM,Active
+EMP1312,Rohan Nair,M,20-Oct-92,H.R.,Specialist,L3,noida,"Dec 30, 2017",EMP1063,rohan.nair@acmecorp.com,Active
+EMP1443,Neha Reddy,female,18 Aug 1987,h.r.,Executive,L2,Mumbai,05/29/2022,EMP1041,neha.reddy@acmecorp.com,Active
+EMP1068,Arjun Joshi,m,11-Apr-84,CUSTOMER SUPPORT,Sr. Analyst,L2,Madras,09/13/2015,EMP1305,arjun.joshi@acmecorp.com,Active
+EMP1184,Suresh Bhatia,M,06 Mar 1990,engineering,Sr. Analyst,L2,chennai,2019-08-02,EMP1372,suresh.bhatia@acmecorp.com,Active
+EMP1168,Saanvi Patel,f,06/22/1984,Legal & Compliance,Associate,L1,Mumbai,08/08/2025,EMP1204,saanvi.patel@acmecorp.com,Active
+EMP1508,Reyansh Joshi,m,03-Jun-02,LEGAL,Executive,L2,Delhi,"Jan 12, 2017",EMP1427,reyansh.joshi@acmecorp.com,Active
+EMP1482,Sandeep Bhatia,M,14/02/1992, MARKETING,Sr. Associate,L2,Bangalore,23/09/2024,EMP1157,sandeep.bhatia@acmecorp.com,Active
+EMP1522,Aadhya Malhotra,f,05/29/2003,H.R.,Team Lead,L3,Madras,10/07/2015,EMP1291,aadhya.malhotra@acmecorp.com,Active
+EMP1536,Aarav Mishra,male,2003-06-06,finance,Analyst,L1,Pune,22-03-2025,EMP1594,aarav.mishra@acmecorp.com,Active
+EMP1007,Deepak Reddy,Male,31 Jul 1978,MARKETING,Associate,L1,Mumbai,18/01/2026,EMP1062,deepak.reddy@acmecorp.com,Active
+EMP1500,Manish Chopra,M,14-02-1975,H.R.,Specialist,L3,noida,18-Aug-17,EMP1137,manish.chopra@acmecorp.com,Active
+EMP1187,Ankit Jain,Male,09/24/1980,MARKETING,Sr. Analyst,L2,Noida,"Feb 13, 2024",EMP1349,ankit.jain@acmecorp.com,Active
+EMP1598,Saanvi Shah,female,21 Dec 1992, Marketing,Consultant,L3,Chennai,09/06/2025,EMP1503,saanvi.shah@acmecorp.com,Active
+EMP1451,Rajesh Agarwal,male,1978-07-17,it,Team Lead,L3,Delhi,09-May-18,EMP1241,rajesh.agarwal@acmecorp.com,Active
+EMP1317,Deepak Agarwal,m,17/04/1984,Sales,Analyst,L1,Gurgaon,"Oct 13, 2025",EMP1087,DEEPAK.AGARWAL@ACMECORP.COM,Active
+EMP1516,Dev Kapoor,male,19 Aug 1999,Sales,Analyst,L1,gurugram,01-Apr-21,EMP1087,dev.kapoor@acmecorp.com,Active
+EMP1575,Sandeep Kapoor,Male,"Mar 16, 1993",MARKETING,Sr. Analyst,L2,pune,"Oct 16, 2020",EMP1009,sandeep.kapoor@acmecorp.com,Active
+EMP1282,Anika Sinha,F,02 Jan 1994,SALES,Consultant,L3,Bengaluru,05-Jul-15,EMP1404,ANIKA.SINHA@ACMECORP.COM,Active
+EMP1350,Divya Singh,female,07-06-1992,FINANCE,Specialist,L3,noida,09/11/2021,EMP1415,divya.singh@acmecorp.com,Active
+EMP1255,Harsh Reddy,Male,1977-10-17,cust support,Executive,L2,Delhi,2024-10-15,EMP1311,harsh.reddy@acmecorp.com,Active
+EMP1545,Kavya Pillai,F,03/09/1998, Marketing,Executive,L2,Bombay,12-04-2015,EMP1080,N/A,Active
+EMP1271,Deepak Agarwal,Male,09/03/1994,hr,Trainee,L1,Madras,04/10/2024,EMP1299,deepak.agarwal@acmecorp.com,Active
+EMP1307,Ishaan Mishra,m,08-Jul-76,Prod,Executive,L2,Gurgaon,16/11/2020,EMP1528,ishaan.mishra@acmecorp.com,Active
+EMP1291,Vikram Rao,M,15-Jul-88,Human Resources,Sr. Specialist,L4,noida,28-08-2017,EMP1063,vikram.rao@acmecorp.com,Active
+EMP1527,Riya Malhotra,Female,29/07/1999,Engineering,Trainee,L1,Bombay,2024-06-15,EMP1240,riya.malhotra@acmecorp.com,Active
+EMP1495,Vihaan Jain,Male,"May 03, 1986", Marketing,Sr. Analyst,L2,Bangalore,"Feb 19, 2021",EMP1466,VIHAAN.JAIN@ACMECORP.COM,Active
+EMP1520,Neha Shah,female,05/13/1982, finance ,Sr. Analyst,L2,Bengaluru,07-Jul-15,EMP1179,neha.shah@acmecorp.com,Active
+EMP1337,KARAN RAO,Male,29/11/1991,hr,Associate,L1,Chennai,"Nov 07, 2023",EMP1088,karan.rao@acmecorp.com,Active
+EMP1181,Kavya Malhotra,f,23-08-2000,legal,Consultant,L3,gurugram,17-01-2020,EMP1194,kavya.malhotra@acmecorp.com,Active
+EMP1505,Nikhil Yadav,m,"Mar 03, 1979",Operations,Sr. Analyst,L2,Mumbai,07-11-2024,EMP1248,nikhil.yadav@acmecorp.com,Active
+EMP1278,Suresh Malhotra,M,1999-07-26,product,Team Lead,L3,BLR,10 Sep 2015,EMP1275,suresh.malhotra@acmecorp.com,Active
+EMP1417,Kabir Pillai,Male,28-Apr-76,legal,Executive,L2,chennai,25/07/2020,EMP1181,kabir.pillai@acmecorp.com,Active
+EMP1258,Pari Iyer,f,1984-04-19,Prod,Analyst,L1,mumbai,27-11-2022,EMP1364,pari.iyer@acmecorp.com,Active
+EMP1001,Karan Singh,male,07-08-1979,Sale,Team Lead,L3,Pune,2016-07-25,EMP1404,karan.singh@acmecorp.com,Active
+EMP1468,Riya Sharma,f,"Dec 05, 1984",Support,Trainee,L1,pune,"Aug 11, 2024",EMP1272,RIYA.SHARMA@ACMECORP.COM,Active
+EMP1200,Aditya Rao,male,08/08/2002,IT,Team Lead,L3,New Delhi,2020-01-12,EMP1241,ADITYA.RAO@ACMECORP.COM,Active
+EMP1454,Karan Kumar,Male,29-May-92,LEGAL,Trainee,L1,Bangalore,23-Dec-15,EMP1191,KARAN.KUMAR@ACMECORP.COM,Active
+EMP1115,Yash Iyer,m,23-09-1999,CUST SUPPORT,Sr. Specialist,L4,Pune,14-Feb-20,EMP1104,null,Active
+EMP1441,Kabir Mishra,m,2002-07-11,Marketing,Sr. Associate,L2,noida,30/08/2021,EMP1006,kabir.mishra@acmecorp.com,Active
+EMP1596,  Neha Saxena  ,female,15-Jun-92,Product,Consultant,L3,Gurgaon,20-Oct-16,EMP1110,neha.saxena@acmecorp.com,Active
+EMP1010,NAVYA PILLAI,female,09 Jun 1976,product,Analyst,L1,gurugram,27 Jul 2017,EMP1307,navya.pillai@acmecorp.com,Active
+EMP1583,Sandeep Sinha,Male,16 May 1990,Engg,Consultant,L3,Mumbai,"Nov 17, 2016",EMP1228,N/A,Active
+EMP1308,Varun Verma,M,10-Oct-81,Sales,Executive,L2,Pune,"Oct 06, 2015",EMP1132,varun.verma@acmecorp.com,Active
+EMP1499,Mohit Iyer,male,-,Prod,AVP,L6,Chennai,24-04-2018,,mohit.iyer@acmecorp.com,Active
+EMP1221,Pari Singh,Female,12/03/2000,Sales,Specialist,L3,chennai,30/03/2025,EMP1566,pari.singh@acmecorp.com,Active
+EMP1034,Ankit Gupta,Male,01/09/2001,human resources,Executive,L2,PUN,29-06-2021,EMP1137,ankit.gupta@acmecorp.com,Active
+EMP1556,Manish Kumar,male,24/07/1999,Mktg,Trainee,L1,Madras,09 Jan 2021,EMP1501,manish.kumar@acmecorp.com,Active
+EMP1103,Rohan Gupta,Male,30 Jul 1980,Sales,Analyst,L1,Bombay,12/04/2019,EMP1243,rohan.gupta@acmecorp.com,Active
+EMP1203,Ankit Das,Male,10-06-1981,sales,Consultant,L3,pune,2023-01-22,EMP1234,ankit.das@acmecorp.com,Active
+EMP1488,Diya Mishra,F,09 Mar 1975,operations,Principal,L5,Pune,2015-03-15,,DIYA.MISHRA@ACMECORP.COM,Active
+EMP1086,Ananya Chopra,Female,2001-09-28,hr,Sr. Analyst,L2,noida,19-Feb-18,EMP1060,ananya.chopra@acmecorp.com,Active
+EMP1453,Kabir Reddy,Male,13 Jul 1994,HR,Analyst,L1,Bengaluru,01/30/2026,EMP1022,kabir.reddy@acmecorp.com,Active
+EMP1120,Kavya Patel,F,06/22/2001,ENGINEERING,Sr. Associate,L2,Hyd,"Aug 19, 2020",EMP1583,kavya.patel@acmecorp.com,Active
+EMP1490,Vikram Chauhan,male,17 Jan 1988,FIN,Associate,L1,Mumbai,08/20/2025,EMP1231,vikram.chauhan@acmecorp.com,Active
+EMP1202,Myra Singh,f,22-Dec-79,sales,Trainee,L1,Delhi,15/09/2015,EMP1001,myra.singh@acmecorp.com,Active
+EMP1075,Vivaan Mishra,male,29-01-1978,product,Analyst,L1,Pune,"Apr 16, 2022",EMP1542,vivaan.mishra@acmecorp.com,Active
+EMP1327,Kavya Sharma,-,17 May 1998,FINANCE,Sr. Associate,L2,PUN,31-May-21,EMP1162,kavya.sharma@acmecorp.com,Active
+EMP1053,ANIKA VERMA,Female,07-05-1994,CUST SUPPORT,Trainee,L1,pune,31 Jan 2019,EMP1293,anika.verma@acmecorp.com,Active
